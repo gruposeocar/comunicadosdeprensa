@@ -61,7 +61,7 @@ def tasa_publicacion():
                     'stroke="{s}" stroke-width="1"/>').format(
             x=x, y=y, f="var(--acento)" if pub else "#eef0f3",
             s="var(--acento)" if pub else "#dfe3e8")
-    svg = """<svg viewBox="0 0 860 260" xmlns="http://www.w3.org/2000/svg" role="img"
+    svg = """<svg viewBox="0 0 860 215" xmlns="http://www.w3.org/2000/svg" role="img"
   aria-label="De cada cien notas de prensa enviadas a los medios, entre tres y cinco acaban publicadas">
   <text class="svg-t" x="40" y="30" font-size="13" font-weight="700" fill="var(--acento)"
         letter-spacing="1">DE CADA 100 NOTAS ENVIADAS</text>
@@ -180,18 +180,22 @@ def comparativa():
             "Se contratan por separado porque funcionan distinto.")
 
 
-def cobertura(n_medios, etiqueta):
-    """Puntos que representan la cobertura de un plan."""
+def cobertura(n_medios, etiqueta, oscuro=False):
+    """Puntos que representan la cobertura de un plan.
+
+    oscuro=True para la tarjeta de plan destacada, que va sobre fondo oscuro."""
+    color = "#6ee7b7" if oscuro else "var(--acento)"
+    color_et = "#8c96ad" if oscuro else "var(--tinta-3)"
     puntos = ""
     for i in range(n_medios):
         fila, col = divmod(i, 20)
-        puntos += '<circle cx="{x}" cy="{y}" r="5.5" fill="var(--acento)" opacity="0.85"/>'.format(
-            x=30 + col * 19, y=30 + fila * 19)
+        puntos += '<circle cx="{x}" cy="{y}" r="5.5" fill="{c}" opacity="0.85"/>'.format(
+            x=30 + col * 19, y=30 + fila * 19, c=color)
     alto = 30 + ((n_medios - 1) // 20 + 1) * 19
     svg = """<svg viewBox="0 0 420 {alto}" xmlns="http://www.w3.org/2000/svg" role="img"
   aria-label="{et}">
-  <text class="svg-t" x="30" y="16" font-size="12" font-weight="700" fill="var(--tinta-3)"
-        letter-spacing=".5">{et}</text>
+  <text class="svg-t" x="30" y="16" font-size="12" font-weight="600" fill="{cet}"
+        letter-spacing=".8">{et}</text>
 {puntos}
-</svg>""".format(alto=alto, et=etiqueta, puntos=puntos)
+</svg>""".format(alto=alto, et=etiqueta, puntos=puntos, cet=color_et)
     return svg

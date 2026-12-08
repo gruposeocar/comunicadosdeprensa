@@ -3,20 +3,80 @@
 from build import (escribir, migas, faq_html, FORMULARIO, CAJA_LATERAL,
                    ORG, servicio_schema, articulo_schema)
 from graficos import proceso, tasa_publicacion
+from planes import tarjetas, franja_descuentos
 
 
 def home():
     cuerpo = """
-<section class="hero">
+<section class="hero oscuro">
   <div class="wrap">
-    <h1>Un comunicado de prensa que los medios publican</h1>
-    <p class="entradilla">Lo escribimos y lo publicamos en 50 periodicos digitales como minimo, con
-    enlace a tu web. Publicacion garantizada o te devolvemos el dinero. Sin permanencia.</p>
-    <div class="hero-cta">
-      <a href="/precios/#cotizar" class="btn lg">Pedir presupuesto</a>
-      <a href="/guia/" class="btn ghost lg">Aprender a escribirlo</a>
+    <div class="hero-dos">
+      <div class="col-texto">
+        <span class="badge"><span class="punto"></span>Publicacion garantizada o te devolvemos el dinero</span>
+        <h1>Un comunicado de prensa que los medios publican</h1>
+        <p class="entradilla">Lo escribimos y lo publicamos en 50 periodicos digitales como minimo, con
+        enlace a tu web. Sin permanencia.</p>
+        <div class="hero-cta">
+          <a href="/precios/#cotizar" class="btn lg">Pedir presupuesto</a>
+          <a href="/guia/" class="btn ghost lg">Aprender a escribirlo</a>
+        </div>
+        <div class="metricas">
+          <div>
+            <div class="cifra">179&nbsp;&euro;</div>
+            <div class="pie-cifra">al mes, sin IVA</div>
+          </div>
+          <div>
+            <div class="cifra">48&nbsp;h</div>
+            <div class="pie-cifra">borrador listo</div>
+          </div>
+          <div>
+            <div class="cifra">50-80</div>
+            <div class="pie-cifra">medios por nota</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lado">
+        <div class="informe">
+          <div class="informe-top">
+            <span class="informe-eti">Informe de publicacion</span>
+            <span class="informe-cuenta">52 de 50 medios</span>
+          </div>
+          <div class="informe-lista">
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Diario digital regional</div>
+                <div class="detalle">Galicia &middot; seccion Economia</div>
+              </div>
+              <span class="marca">dofollow</span>
+            </div>
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Medio economico nacional</div>
+                <div class="detalle">Espana &middot; seccion Empresas</div>
+              </div>
+              <span class="marca gris">nofollow</span>
+            </div>
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Portal sectorial</div>
+                <div class="detalle">Vertical de tu sector</div>
+              </div>
+              <span class="marca">dofollow</span>
+            </div>
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Agregador de noticias</div>
+                <div class="detalle">Google News</div>
+              </div>
+              <span class="marca verde">indexado</span>
+            </div>
+          </div>
+          <p class="nota">Asi es el informe que recibes al terminar: el enlace directo de cada medio que
+          la ha publicado, sin cifras infladas.</p>
+        </div>
+      </div>
     </div>
-    <p class="hero-nota">Respuesta en menos de 24&nbsp;horas &middot; Desde 179&nbsp;&euro; al mes, sin permanencia</p>
+    <p class="hero-nota">Respuesta en menos de 24&nbsp;horas laborables &middot; Nota suelta desde 95&nbsp;&euro;</p>
   </div>
 </section>
 
@@ -53,28 +113,27 @@ def home():
   <div class="wrap">
     <h2>Como trabajamos</h2>
     <p class="sub">Cuatro pasos. Tu solo intervienes en el primero y en el visto bueno.</p>
-    <div style="max-width:860px;margin:0 auto 30px">{proceso}</div>
-    <div class="rejilla dos">
+    <div class="rejilla cuatro">
       <div class="caja">
-        <div class="num">Paso 1</div>
+        <div class="num circulo">1</div>
         <h3>Nos cuentas que quieres anunciar</h3>
         <p>Por telefono o por escrito, como prefieras. Diez minutos bastan. Si lo que tienes no da
         para una noticia, te lo decimos y buscamos otro enfoque.</p>
       </div>
       <div class="caja">
-        <div class="num">Paso 2</div>
+        <div class="num circulo">2</div>
         <h3>Redactamos la nota</h3>
         <p>Con estructura de piramide invertida, titular de prensa y las cinco W resueltas en el primer
         parrafo. La recibes para aprobarla antes de que salga.</p>
       </div>
       <div class="caja">
-        <div class="num">Paso 3</div>
+        <div class="num circulo">3</div>
         <h3>La publicamos y la distribuimos</h3>
         <p>Se publica en los periodicos digitales de tu plan, con enlace a tu web y entrada en Google
         News. La publicacion esta garantizada por contrato.</p>
       </div>
       <div class="caja">
-        <div class="num">Paso 4</div>
+        <div class="num circulo">4</div>
         <h3>Te pasamos el informe</h3>
         <p>El enlace directo a cada periodico que la ha publicado, para que lo compruebes tu mismo.
         Sin cifras infladas: lo que hay es lo que ves.</p>
@@ -149,6 +208,19 @@ def home():
   </div>
 </div>
 
+<div class="bloque">
+  <div class="wrap">
+    <div class="eti">Tarifas</div>
+    <h2>Planes mensuales, sin permanencia</h2>
+    <p class="sub">Si tu nota no sale en el numero de medios contratado, te devolvemos el dinero.
+    Pausas el mes que no tengas nada que contar.</p>
+    <div class="precios">{tarjetas}</div>
+    <div style="margin:20px 0 0">{franja}</div>
+    <p style="font-size:15px;color:var(--tinta-3);margin:18px 0 0">Tambien publicamos notas sueltas, sin plan:
+    <a href="/precios/#suelta">desde 95&nbsp;&euro; la nota</a>.</p>
+  </div>
+</div>
+
 <div class="bloque crema">
   <div class="wrap">
     <div style="max-width:720px">
@@ -193,7 +265,9 @@ def home():
     ]
     faq, faq_ld = faq_html(preguntas)
     cuerpo = cuerpo.format(caja=CAJA_LATERAL, faq=faq, form=FORMULARIO,
-                           tasa=tasa_publicacion(), proceso=proceso())
+                           tasa=tasa_publicacion(), proceso=proceso(),
+                           tarjetas=tarjetas(enlace="/precios/#cotizar", puntos_max=4),
+                           franja=franja_descuentos())
     return escribir("/", "Comunicado de prensa: redaccion, publicacion y envio a medios",
                     "Escribimos y publicamos tu comunicado de prensa en 50 periodicos digitales como minimo, "
                     "con enlace a tu web. Desde 179 euros al mes, sin permanencia.",

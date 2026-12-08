@@ -15,6 +15,9 @@
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="/estilo.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "ComunicadosdePrensa.es", "url": "https://comunicadosdeprensa.es", "description": "Servicio de redacción, publicación y distribución de notas de prensa en España.", "address": {"@type": "PostalAddress", "addressLocality": "Ferrol", "addressRegion": "A Coruña", "addressCountry": "ES"}, "areaServed": {"@type": "Country", "name": "España"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Cuánto cuesta publicar un comunicado de prensa", "acceptedAnswer": {"@type": "Answer", "text": "Desde 179 euros al mes, con redacción incluida y publicación garantizada en 50 periódicos digitales. Los planes de 349 y 599 euros amplian la cobertura a 70 y 80 medios y anaden distribución por agencia nacional. Sin permanencia."}}, {"@type": "Question", "name": "Garantizais que salga publicado", "acceptedAnswer": {"@type": "Answer", "text": "Si. La nota se publica en el número de periódicos digitales de tu plan o te devolvemos el dinero, y recibes el enlace de cada uno. Lo que nadie puede garantizarte es que un periodista de prensa generalista decida además escribir su propia noticia sobre ti: eso depende de que lo que cuentes le interese."}}, {"@type": "Question", "name": "Cuánto tarda", "acceptedAnswer": {"@type": "Answer", "text": "El borrador lo tienes en 48 horas laborables desde que nos cuentas la noticia. Una vez lo apruebas, la publicación y el envío salen el mismo día. Si tienes una fecha limite, dilo al pedir el presupuesto."}}, {"@type": "Question", "name": "Puedo enviaros la nota ya escrita", "acceptedAnswer": {"@type": "Answer", "text": "Si. En ese caso solo cobramos la publicación y la distribución, que sale más barato. La revisamos igualmente y te avisamos si vemos algo que vaya a hacer que la descarten."}}, {"@type": "Question", "name": "Los enlaces son dofollow", "acceptedAnswer": {"@type": "Answer", "text": "Depende del medio, y en el informe se indica cual es cual. Si lo que buscas concretamente es autoridad SEO con enlaces dofollow en cabeceras que elijas tu, lo que te encaja es enlaces en prensa, que es un servicio distinto y se presupuesta por medio."}}, {"@type": "Question", "name": "Trabajais con empresas de fuera de Galicia", "acceptedAnswer": {"@type": "Answer", "text": "Si, trabajamos en toda España. Tenemos más musculo en medios gallegos por cercanía, pero la distribución es nacional y segmentada por sector."}}]}</script>
@@ -25,15 +28,7 @@
 <header class="top">
   <div class="wrap">
     <a href="/" class="logo" aria-label="ComunicadosdePrensa.es, inicio">
-      <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false">
-        <rect x="3" y="4" width="28" height="32" rx="4" fill="#fff" stroke="var(--acento)" stroke-width="2.4"/>
-        <rect x="8" y="10" width="18" height="4" rx="1.4" fill="var(--acento)"/>
-        <rect x="8" y="18" width="18" height="2.2" rx="1.1" fill="#9aa4b1"/>
-        <rect x="8" y="23" width="18" height="2.2" rx="1.1" fill="#9aa4b1"/>
-        <rect x="8" y="28" width="11" height="2.2" rx="1.1" fill="#9aa4b1"/>
-        <circle cx="32" cy="9" r="6" fill="var(--destacado)"/>
-      </svg>
-      <span class="logo-txt">Comunicados<span>dePrensa</span></span>
+      <span class="logo-txt">comunicados<span>deprensa</span></span>
     </a>
     <nav class="main" id="nav"><a href="/publicar-nota-de-prensa/">Servicios</a><a href="/comunicados/">Comunicados</a><a href="/comprar-enlaces-prensa/">Enlaces en prensa</a><a href="/medios/">Medios</a><a href="/guia/">Guía</a><a href="/precios/">Precios</a></nav>
     <div style="display:flex;gap:10px;align-items:center">
@@ -42,17 +37,86 @@
     </div>
   </div>
 </header>
-
-<section class="hero">
+<div class="tira">
   <div class="wrap">
-    <h1>Un comunicado de prensa que los medios publican</h1>
-    <p class="entradilla">Lo escribimos y lo publicamos en 50 periódicos digitales como mínimo, con
-    enlace a tu web. Publicación garantizada o te devolvemos el dinero. Sin permanencia.</p>
-    <div class="hero-cta">
-      <a href="/precios/#cotizar" class="btn lg">Pedir presupuesto</a>
-      <a href="/guia/" class="btn ghost lg">Aprender a escribirlo</a>
+    <span class="garantia"><span class="punto"></span>Publicación garantizada</span>
+    <span>50 periódicos digitales como mínimo</span>
+    <span class="sep opcional">&middot;</span>
+    <span class="opcional">Borrador en 48 horas laborables</span>
+    <span class="sep opcional">&middot;</span>
+    <span class="opcional">Sin permanencia</span>
+  </div>
+</div>
+
+<section class="hero oscuro">
+  <div class="wrap">
+    <div class="hero-dos">
+      <div class="col-texto">
+        <span class="badge"><span class="punto"></span>Publicación garantizada o te devolvemos el dinero</span>
+        <h1>Un comunicado de prensa que los medios publican</h1>
+        <p class="entradilla">Lo escribimos y lo publicamos en 50 periódicos digitales como mínimo, con
+        enlace a tu web. Sin permanencia.</p>
+        <div class="hero-cta">
+          <a href="/precios/#cotizar" class="btn lg">Pedir presupuesto</a>
+          <a href="/guia/" class="btn ghost lg">Aprender a escribirlo</a>
+        </div>
+        <div class="metricas">
+          <div>
+            <div class="cifra">179&nbsp;&euro;</div>
+            <div class="pie-cifra">al mes, sin IVA</div>
+          </div>
+          <div>
+            <div class="cifra">48&nbsp;h</div>
+            <div class="pie-cifra">borrador listo</div>
+          </div>
+          <div>
+            <div class="cifra">50-80</div>
+            <div class="pie-cifra">medios por nota</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lado">
+        <div class="informe">
+          <div class="informe-top">
+            <span class="informe-eti">Informe de publicación</span>
+            <span class="informe-cuenta">52 de 50 medios</span>
+          </div>
+          <div class="informe-lista">
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Diario digital regional</div>
+                <div class="detalle">Galicia &middot; sección Economía</div>
+              </div>
+              <span class="marca">dofollow</span>
+            </div>
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Medio económico nacional</div>
+                <div class="detalle">España &middot; sección Empresas</div>
+              </div>
+              <span class="marca gris">nofollow</span>
+            </div>
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Portal sectorial</div>
+                <div class="detalle">Vertical de tu sector</div>
+              </div>
+              <span class="marca">dofollow</span>
+            </div>
+            <div class="informe-fila">
+              <div>
+                <div class="medio">Agregador de noticias</div>
+                <div class="detalle">Google News</div>
+              </div>
+              <span class="marca verde">indexado</span>
+            </div>
+          </div>
+          <p class="nota">Así es el informe que recibes al terminar: el enlace directo de cada medio que
+          la ha publicado, sin cifras infladas.</p>
+        </div>
+      </div>
     </div>
-    <p class="hero-nota">Respuesta en menos de 24&nbsp;horas &middot; Desde 179&nbsp;&euro; al mes, sin permanencia</p>
+    <p class="hero-nota">Respuesta en menos de 24&nbsp;horas laborables &middot; Nota suelta desde 95&nbsp;&euro;</p>
   </div>
 </section>
 
@@ -83,7 +147,7 @@
     </div>
     <div style="max-width:860px;margin:10px auto 0">
 <figure class="fig">
-<svg viewBox="0 0 860 260" xmlns="http://www.w3.org/2000/svg" role="img"
+<svg viewBox="0 0 860 215" xmlns="http://www.w3.org/2000/svg" role="img"
   aria-label="De cada cien notas de prensa enviadas a los medios, entre tres y cinco acaban publicadas">
   <text class="svg-t" x="40" y="30" font-size="13" font-weight="700" fill="var(--acento)"
         letter-spacing="1">DE CADA 100 NOTAS ENVIADAS</text>
@@ -106,75 +170,27 @@
   <div class="wrap">
     <h2>Como trabajamos</h2>
     <p class="sub">Cuatro pasos. Tu solo intervienes en el primero y en el visto bueno.</p>
-    <div style="max-width:860px;margin:0 auto 30px">
-<figure class="fig">
-<svg viewBox="0 0 860 190" xmlns="http://www.w3.org/2000/svg" role="img"
-  aria-label="Las cuatro fases del servicio: nos cuentas la noticia, la redactamos, se publica y recibes el informe">
-  <text class="svg-t" x="40" y="28" font-size="13" font-weight="700" fill="var(--acento)"
-        letter-spacing="1">DE LA IDEA AL MEDIO</text>
-
-  <g>
-    <rect x="40" y="46" width="158" height="104" rx="10" fill="#fff" stroke="var(--linea)" stroke-width="1.5"/>
-    <circle cx="119" cy="76" r="16" fill="var(--acento)"/>
-    <text class="svg-t" x="119" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
-    <text class="svg-t" x="119" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--tinta)">Nos cuentas</text>
-    <text class="svg-t" x="119" y="133" text-anchor="middle" font-size="14" fill="var(--tinta-3)">la noticia</text>
-  </g>
-  <path d="M207 98 L229 98" stroke="var(--acento)" stroke-width="2" stroke-linecap="round"/>
-  <path d="M223 92 L229 98 L223 104" fill="none" stroke="var(--acento)" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <g>
-    <rect x="238" y="46" width="158" height="104" rx="10" fill="#fff" stroke="var(--linea)" stroke-width="1.5"/>
-    <circle cx="317" cy="76" r="16" fill="var(--acento)"/>
-    <text class="svg-t" x="317" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
-    <text class="svg-t" x="317" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--tinta)">La redactamos</text>
-    <text class="svg-t" x="317" y="133" text-anchor="middle" font-size="14" fill="var(--tinta-3)">y la apruebas</text>
-  </g>
-  <path d="M405 98 L427 98" stroke="var(--acento)" stroke-width="2" stroke-linecap="round"/>
-  <path d="M421 92 L427 98 L421 104" fill="none" stroke="var(--acento)" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <g>
-    <rect x="436" y="46" width="158" height="104" rx="10" fill="#fff" stroke="var(--linea)" stroke-width="1.5"/>
-    <circle cx="515" cy="76" r="16" fill="var(--acento)"/>
-    <text class="svg-t" x="515" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
-    <text class="svg-t" x="515" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--tinta)">Se publica</text>
-    <text class="svg-t" x="515" y="133" text-anchor="middle" font-size="14" fill="var(--tinta-3)">en los medios</text>
-  </g>
-  <path d="M603 98 L625 98" stroke="var(--acento)" stroke-width="2" stroke-linecap="round"/>
-  <path d="M619 92 L625 98 L619 104" fill="none" stroke="var(--acento)" stroke-width="2"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <g>
-    <rect x="634" y="46" width="158" height="104" rx="10" fill="#fff" stroke="var(--linea)" stroke-width="1.5"/>
-    <circle cx="713" cy="76" r="16" fill="var(--acento)"/>
-    <text class="svg-t" x="713" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
-    <text class="svg-t" x="713" y="113" text-anchor="middle" font-size="15" font-weight="600" fill="var(--tinta)">Recibes</text>
-    <text class="svg-t" x="713" y="133" text-anchor="middle" font-size="14" fill="var(--tinta-3)">el informe</text>
-  </g>
-</svg>
-<figcaption>El proceso completo. Tu intervienes en el primer paso y en la aprobación del texto.</figcaption>
-</figure>
-</div>
-    <div class="rejilla dos">
+    <div class="rejilla cuatro">
       <div class="caja">
-        <div class="num">Paso 1</div>
+        <div class="num circulo">1</div>
         <h3>Nos cuentas que quieres anunciar</h3>
         <p>Por teléfono o por escrito, como prefieras. Diez minutos bastan. Si lo que tienes no da
         para una noticia, te lo decimos y buscamos otro enfoque.</p>
       </div>
       <div class="caja">
-        <div class="num">Paso 2</div>
+        <div class="num circulo">2</div>
         <h3>Redactamos la nota</h3>
         <p>Con estructura de pirámide invertida, titular de prensa y las cinco W resueltas en el primer
         párrafo. La recibes para aprobarla antes de que salga.</p>
       </div>
       <div class="caja">
-        <div class="num">Paso 3</div>
+        <div class="num circulo">3</div>
         <h3>La publicamos y la distribuimos</h3>
         <p>Se publica en los periódicos digitales de tu plan, con enlace a tu web y entrada en Google
         News. La publicación esta garantizada por contrato.</p>
       </div>
       <div class="caja">
-        <div class="num">Paso 4</div>
+        <div class="num circulo">4</div>
         <h3>Te pasamos el informe</h3>
         <p>El enlace directo a cada periódico que la ha publicado, para que lo compruebes tu mismo.
         Sin cifras infladas: lo que hay es lo que ves.</p>
@@ -226,7 +242,8 @@
 <aside class="aside">
   <div class="card">
     <h3>Publicamos tu nota de prensa</h3>
-    <p>La redactamos, la publicamos y la enviamos a los medios que interesan a tu sector. Desde 95&nbsp;&euro;.</p>
+    <p>La redactamos, la publicamos y la enviamos a los medios que interesan a tu sector. Desde 95&nbsp;&euro; la nota suelta
+    y 179&nbsp;&euro; al mes el plan con publicación garantizada.</p>
     <a href="/precios/#cotizar" class="btn">Ver precios</a>
   </div>
   <div class="card">
@@ -259,6 +276,64 @@
         <p>El esqueleto en blanco con las indicaciones dentro.</p>
       </div>
     </div>
+  </div>
+</div>
+
+<div class="bloque">
+  <div class="wrap">
+    <div class="eti">Tarifas</div>
+    <h2>Planes mensuales, sin permanencia</h2>
+    <p class="sub">Si tu nota no sale en el número de medios contratado, te devolvemos el dinero.
+    Pausas el mes que no tengas nada que contar.</p>
+    <div class="precios">
+  <div class="plan">
+    
+    <h3>Básico</h3>
+    <p style="font-size:15px;margin:0;color:var(--tinta-3)">Para empezar y probarlo</p>
+    <div class="precio">179&nbsp;&euro; <small>/mes</small></div>
+    <p style="font-size:14px;margin:0;color:var(--tinta-3)">sin IVA, sin permanencia</p>
+    <div class="cobertura"><svg viewBox="0 0 420 87" xmlns="http://www.w3.org/2000/svg" role="img"
+  aria-label="50 MEDIOS">
+  <text class="svg-t" x="30" y="16" font-size="12" font-weight="600" fill="var(--tinta-3)"
+        letter-spacing=".8">50 MEDIOS</text>
+<circle cx="30" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="220" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="239" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="258" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="277" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="296" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="315" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="334" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="353" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="372" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="391" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="30" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="220" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="239" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="258" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="277" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="296" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="315" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="334" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="353" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="372" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="391" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="30" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/>
+</svg></div>
+    <ul><li>Redacción periodística incluida</li><li>Publicación en 50 medios digitales</li><li>Enlace a tu web en cada publicación</li><li>Indexación en Google News</li></ul>
+    <a href="/precios/#cotizar" class="btn ghost">Empezar con Básico</a>
+  </div>
+  <div class="plan destacado">
+    <span class="etiqueta">El más contratado</span>
+    <h3>Alcance</h3>
+    <p style="font-size:15px;margin:0;color:var(--tinta-3)">El que contrata casi todo el mundo</p>
+    <div class="precio">349&nbsp;&euro; <small>/mes</small></div>
+    <p style="font-size:14px;margin:0;color:var(--tinta-3)">sin IVA, sin permanencia</p>
+    <div class="cobertura"><svg viewBox="0 0 420 106" xmlns="http://www.w3.org/2000/svg" role="img"
+  aria-label="70 MEDIOS">
+  <text class="svg-t" x="30" y="16" font-size="12" font-weight="600" fill="#8c96ad"
+        letter-spacing=".8">70 MEDIOS</text>
+<circle cx="30" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="49" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="68" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="87" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="106" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="125" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="144" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="163" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="182" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="201" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="220" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="239" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="258" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="277" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="296" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="315" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="334" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="353" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="372" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="391" cy="30" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="30" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="49" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="68" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="87" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="106" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="125" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="144" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="163" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="182" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="201" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="220" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="239" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="258" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="277" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="296" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="315" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="334" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="353" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="372" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="391" cy="49" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="30" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="49" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="68" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="87" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="106" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="125" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="144" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="163" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="182" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="201" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="220" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="239" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="258" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="277" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="296" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="315" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="334" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="353" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="372" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="391" cy="68" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="30" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="49" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="68" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="87" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="106" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="125" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="144" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="163" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="182" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/><circle cx="201" cy="87" r="5.5" fill="#6ee7b7" opacity="0.85"/>
+</svg></div>
+    <ul><li>Todo lo del plan Básico</li><li>Publicación en 70 medios digitales</li><li>Distribución por agencia nacional</li><li>Optimización para buscadores con IA</li></ul>
+    <a href="/precios/#cotizar" class="btn ghost">Empezar con Alcance</a>
+  </div>
+  <div class="plan">
+    
+    <h3>Autoridad</h3>
+    <p style="font-size:15px;margin:0;color:var(--tinta-3)">Para lanzamientos y marcas</p>
+    <div class="precio">599&nbsp;&euro; <small>/mes</small></div>
+    <p style="font-size:14px;margin:0;color:var(--tinta-3)">sin IVA, sin permanencia</p>
+    <div class="cobertura"><svg viewBox="0 0 420 106" xmlns="http://www.w3.org/2000/svg" role="img"
+  aria-label="80 MEDIOS">
+  <text class="svg-t" x="30" y="16" font-size="12" font-weight="600" fill="var(--tinta-3)"
+        letter-spacing=".8">80 MEDIOS</text>
+<circle cx="30" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="220" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="239" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="258" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="277" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="296" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="315" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="334" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="353" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="372" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="391" cy="30" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="30" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="220" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="239" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="258" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="277" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="296" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="315" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="334" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="353" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="372" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="391" cy="49" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="30" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="220" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="239" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="258" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="277" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="296" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="315" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="334" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="353" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="372" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="391" cy="68" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="30" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="49" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="68" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="87" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="106" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="125" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="144" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="163" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="182" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="201" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="220" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="239" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="258" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="277" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="296" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="315" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="334" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="353" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="372" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/><circle cx="391" cy="87" r="5.5" fill="var(--acento)" opacity="0.85"/>
+</svg></div>
+    <ul><li>Todo lo del plan Alcance</li><li>Publicación en 80 medios digitales</li><li>Distribución por dos agencias nacionales</li><li>Prioridad de publicación</li></ul>
+    <a href="/precios/#cotizar" class="btn ghost">Empezar con Autoridad</a>
+  </div></div>
+    <div style="margin:20px 0 0"><div class="descuentos"><span>Pago trimestral por adelantado: <b>-10&nbsp;%</b></span><span>Pago anual por adelantado: <b>-20&nbsp;%</b></span><span>Agencias y revendedores: <b>tarifa en marca blanca</b></span><span>Asociaciones y colegios profesionales: <b>condiciones para sus asociados</b></span></div></div>
+    <p style="font-size:15px;color:var(--tinta-3);margin:18px 0 0">También publicamos notas sueltas, sin plan:
+    <a href="/precios/#suelta">desde 95&nbsp;&euro; la nota</a>.</p>
   </div>
 </div>
 
@@ -307,16 +382,8 @@
   <div class="wrap">
     <div class="pie-rejilla">
       <div>
-        <div class="pie-logo">
-          <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style="vertical-align:-6px;margin-right:7px">
-            <rect x="3" y="4" width="28" height="32" rx="4" fill="none" stroke="#fff" stroke-width="2.4"/>
-            <rect x="8" y="10" width="18" height="4" rx="1.4" fill="#fff"/>
-            <rect x="8" y="18" width="18" height="2.2" rx="1.1" fill="#6b7482"/>
-            <rect x="8" y="23" width="18" height="2.2" rx="1.1" fill="#6b7482"/>
-            <rect x="8" y="28" width="11" height="2.2" rx="1.1" fill="#6b7482"/>
-            <circle cx="32" cy="9" r="6" fill="var(--destacado)"/>
-          </svg>ComunicadosdePrensa.es</div>
-        <p style="color:#8b94a0;line-height:1.6;margin:0">Redacción, publicación y distribución de notas de prensa para empresas y profesionales en España.</p>
+        <div class="pie-logo">comunicados<span>deprensa.es</span></div>
+        <p style="color:var(--claro-2);line-height:1.65;margin:0">Redacción, publicación y distribución de notas de prensa para empresas y profesionales en España.</p>
       </div>
       <div>
         <h4>Servicios</h4>

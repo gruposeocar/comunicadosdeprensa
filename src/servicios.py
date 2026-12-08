@@ -3,6 +3,7 @@
 from build import escribir, migas, faq_html, FORMULARIO, CAJA_LATERAL, servicio_schema, articulo_schema
 from graficos import cobertura, comparativa, proceso, tasa_publicacion
 from paginas import pagina_servicio
+from planes import tarjetas as tarjetas_planes, franja_descuentos
 
 
 def publicar():
@@ -562,39 +563,7 @@ def precios():
          "nota suelta. Es la forma mas barata de probarlo."),
     ]
     faq, faq_ld = faq_html(preguntas)
-    planes = [
-        ("Basico", "Para empezar y probarlo", 179, 50,
-         ["Redaccion periodistica incluida", "Publicacion en 50 medios digitales",
-          "Enlace a tu web en cada publicacion", "Indexacion en Google News",
-          "Informe con el enlace de cada medio", "Publicacion en 2 a 5 dias"], False),
-        ("Alcance", "El que contrata casi todo el mundo", 349, 70,
-         ["Todo lo del plan Basico", "Publicacion en 70 medios digitales",
-          "Distribucion por agencia nacional", "Optimizacion para buscadores con IA",
-          "Publicacion en 1 a 3 dias", "Revision del texto contigo"], True),
-        ("Autoridad", "Para lanzamientos y marcas", 599, 80,
-         ["Todo lo del plan Alcance", "Publicacion en 80 medios digitales",
-          "Distribucion por dos agencias nacionales", "Prioridad de publicacion",
-          "Asesoramiento sobre el angulo noticiable", "Informe ampliado de repercusion"], False),
-    ]
-    tarjetas = ""
-    for nombre, lema, precio, medios_n, puntos, destacado in planes:
-        lis = "".join("<li>{}</li>".format(p) for p in puntos)
-        tarjetas += """
-  <div class="plan{dest}">
-    {etq}
-    <h3>{nombre}</h3>
-    <p style="color:var(--tinta-3);font-size:15px;margin:0">{lema}</p>
-    <div class="precio">{precio} <small>&euro;/mes</small></div>
-    <p style="font-size:14px;color:var(--tinta-3);margin:0">sin IVA, sin permanencia</p>
-    <div class="cobertura">{cob}</div>
-    <ul>{lis}</ul>
-    <a href="#cotizar" class="btn{ghost}">Empezar con {nombre}</a>
-  </div>""".format(
-            dest=" destacado" if destacado else "",
-            etq='<span class="etiqueta">El mas contratado</span>' if destacado else "",
-            nombre=nombre, lema=lema, precio=precio, lis=lis,
-            ghost="" if destacado else " ghost",
-            cob=cobertura(medios_n, "{} MEDIOS".format(medios_n)))
+    tarjetas = tarjetas_planes()
 
     cuerpo = """
 {bar}
@@ -605,9 +574,11 @@ def precios():
 medios contratado, te devolvemos el dinero. Sin permanencia: pausas el mes que no tengas nada que contar.</p>
 </article>
 
-<div class="precios" style="margin:40px 0 20px">
+<div class="precios" style="margin:40px 0 18px">
 {tarjetas}
 </div>
+
+<div style="margin:0 0 20px">{franja}</div>
 
 <div style="max-width:760px">
 <article>
@@ -624,14 +595,17 @@ de cada cabecera: desde unos 50&nbsp;&euro; en prensa local hasta mas de 600&nbs
 nacionales. Es un producto distinto y lo explicamos en
 <a href="/comprar-enlaces-prensa/">comprar enlaces en prensa</a>.</p>
 
-<h2>Descuentos</h2>
+<h2 id="suelta">Una nota suelta, sin plan mensual</h2>
+<p>Si solo quieres publicar una nota concreta y no un plan al mes, estos son los precios por nota.
+Se pagan una vez, no hay cuota ni permanencia.</p>
 <table>
-  <tr><th>Situacion</th><th>Descuento</th></tr>
-  <tr><td>Pago trimestral por adelantado</td><td>-10%</td></tr>
-  <tr><td>Pago anual por adelantado</td><td>-20%</td></tr>
-  <tr><td>Agencias y revendedores</td><td>Tarifa en marca blanca, consultar</td></tr>
-  <tr><td>Asociaciones y colegios profesionales</td><td>Condiciones para sus asociados</td></tr>
+  <tr><th>Lo que necesitas</th><th>Que incluye</th><th>Precio</th></tr>
+  <tr><td>Que alguien la escriba bien</td><td>Redaccion periodistica y publicacion basica</td><td>95&nbsp;&euro;</td></tr>
+  <tr><td>Que llegue a periodistas</td><td>Redaccion y distribucion segmentada a medios</td><td>195&nbsp;&euro;</td></tr>
+  <tr><td>Campaña completa</td><td>Redaccion, distribucion ampliada e informe de repercusion</td><td>395&nbsp;&euro;</td></tr>
 </table>
+<p>Si ya tienes la nota escrita, el precio baja porque solo cobramos la publicacion y la distribucion.
+Los planes mensuales de arriba salen mas a cuenta desde la segunda nota.</p>
 
 <h2>Lo que no cobramos</h2>
 <p>La consulta inicial, las revisiones del texto hasta que lo apruebes y el informe final. Tampoco
@@ -646,7 +620,7 @@ algo que no va a funcionar.</p>
 </article>
 </div>
 </div></main>
-""".format(bar=bar, tarjetas=tarjetas, faq=faq, form=FORMULARIO)
+""".format(bar=bar, tarjetas=tarjetas, franja=franja_descuentos(), faq=faq, form=FORMULARIO)
     return escribir("/precios/", "Precios: planes de notas de prensa desde 179 euros al mes",
                     "Planes mensuales de notas de prensa con publicacion garantizada en 50, 70 u 80 medios "
                     "digitales. Desde 179 euros al mes, sin permanencia y con informe de resultados.",
