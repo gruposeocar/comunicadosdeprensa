@@ -40,15 +40,6 @@ nav.main a:hover{color:#fff;text-decoration:none}
 .btn.bloque-ancho{display:block;width:100%;text-align:center}
 .menu-btn{display:none;background:none;border:0;font-size:24px;cursor:pointer;color:#fff}
 
-/* tira de titulares bajo la cabecera */
-.tira{background:var(--noche);color:var(--claro-1);font-size:13px;letter-spacing:.2px}
-.tira .wrap{display:flex;gap:10px 22px;align-items:center;padding:10px 24px;flex-wrap:wrap}
-.tira .garantia{display:inline-flex;align-items:center;gap:8px;color:#6ee7b7;font-weight:600;
-  font-size:12px;letter-spacing:.9px;text-transform:uppercase}
-.tira .punto{width:7px;height:7px;border-radius:999px;background:#34d399;display:inline-block}
-.tira .sep{color:#5a627a}
-@media(max-width:700px){.tira .opcional{display:none}}
-
 /* hero */
 .hero{padding:56px 0 50px;border-bottom:1px solid var(--linea)}
 .hero h1{font-size:46px;line-height:1.1;margin:0 0 18px;letter-spacing:-1.4px}
