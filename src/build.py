@@ -53,16 +53,6 @@ BASE = """<!DOCTYPE html>
     </div>
   </div>
 </header>
-<div class="tira">
-  <div class="wrap">
-    <span class="garantia"><span class="punto"></span>Publicacion garantizada</span>
-    <span>50 periodicos digitales como minimo</span>
-    <span class="sep opcional">&middot;</span>
-    <span class="opcional">Borrador en 48 horas laborables</span>
-    <span class="sep opcional">&middot;</span>
-    <span class="opcional">Sin permanencia</span>
-  </div>
-</div>
 {body}
 <footer class="pie">
   <div class="wrap">
@@ -104,7 +94,6 @@ BASE = """<!DOCTYPE html>
     </div>
     <div class="pie-abajo">
       <div>&copy; 2026 ComunicadosdePrensa.es &middot; Grupo Seocar S.L.</div>
-      <div>Ferrol, Galicia &middot; Espana</div>
     </div>
   </div>
 </footer>
