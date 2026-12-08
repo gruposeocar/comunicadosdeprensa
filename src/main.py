@@ -3,7 +3,7 @@
 import os, shutil, datetime
 import build
 from build import OUT, SITE, CSS
-import paginas, servicios, guias, guias2, medios, legal, comunicados
+import paginas, servicios, guias, guias2, medios, legal, comunicados, territorio, notas
 
 if os.path.isdir(OUT):
     shutil.rmtree(OUT)
@@ -34,11 +34,15 @@ rutas.append(guias2.evento())
 rutas.append(guias2.diferencia())
 rutas.append(guias2.ingles())
 
-# Comunicados por categoria
+# Comunicados por categoria y notas publicadas
 rutas.extend(comunicados.todas())
+rutas.extend(notas.todas([(c[0], c[1]) for c in comunicados.CATS]))
 
 # Directorio
 rutas.append(medios.directorio())
+
+# Paginas por comunidad autonoma
+rutas.extend(territorio.todas())
 
 # Legal
 rutas.append(legal.contacto())

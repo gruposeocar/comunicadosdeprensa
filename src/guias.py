@@ -4,7 +4,13 @@ from build import escribir, migas, faq_html, CAJA_LATERAL, articulo_schema
 from graficos import piramide
 
 
-def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas, actualizado="Noviembre de 2026"):
+FECHA_REVISION = "8 de diciembre de 2026"
+FECHA_ISO = "2026-12-08"
+AUTOR_NOMBRE = "Diego Sánchez"
+
+
+def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas,
+         actualizado=FECHA_REVISION, fecha_iso=FECHA_ISO):
     bar, bar_ld = migas([("Inicio", "/"), ("Guia", "/guia/"), (h1, None)])
     faq, faq_ld = faq_html(preguntas)
     cuerpo = """
@@ -13,8 +19,9 @@ def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas, actualizado
 <article class="contenido">
 <h1>{h1}</h1>
 <p class="entradilla">{ent}</p>
-<p style="font-family:-apple-system,sans-serif;font-size:14px;color:var(--tinta-3);
-   border-bottom:1px solid var(--linea);padding-bottom:16px">Actualizado: {act}</p>
+<p style="font-size:14px;color:var(--tinta-3);border-bottom:1px solid var(--linea);
+   padding-bottom:16px;margin-bottom:28px">Por <strong style="color:var(--tinta-2)">{autor}</strong>,
+   de ComunicadosdePrensa.es &middot; Actualizado el {act}</p>
 {cuerpo}
 {faq}
 <div class="card" style="margin-top:44px">
@@ -25,10 +32,10 @@ def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas, actualizado
 </article>
 {caja}
 </div></div></main>
-""".format(bar=bar, h1=h1, ent=entradilla, act=actualizado, cuerpo=cuerpo_html,
-           faq=faq, caja=CAJA_LATERAL)
+""".format(bar=bar, h1=h1, ent=entradilla, act=actualizado, autor=AUTOR_NOMBRE,
+           cuerpo=cuerpo_html, faq=faq, caja=CAJA_LATERAL)
     return escribir(ruta, titulo, desc, cuerpo,
-                    [bar_ld, faq_ld, articulo_schema(titulo, desc, ruta)], "/guia/", "article")
+                    [bar_ld, faq_ld, articulo_schema(titulo, desc, ruta, fecha_iso)], "/guia/", "article")
 
 
 def indice():
@@ -40,6 +47,7 @@ def indice():
 <h1>Guia de la nota de prensa</h1>
 <p class="entradilla">Todo lo que necesitas para escribir y enviar una nota de prensa por tu cuenta.
 Publicado entero y gratis: no hay registro, ni correo que dejar, ni PDF que descargar.</p>
+<p style="font-size:14px;color:var(--tinta-3);border-bottom:1px solid var(--linea);padding-bottom:16px;margin-bottom:28px">Por <strong style="color:var(--tinta-2)">Diego Sánchez</strong>, de ComunicadosdePrensa.es &middot; Actualizado el 8 de diciembre de 2026</p>
 </article>
 
 <div class="rejilla" style="margin-top:44px">
@@ -135,7 +143,12 @@ ejemplos enteros y la plantilla completa.</p>
     return escribir("/guia/", "Guia completa de la nota de prensa: estructura, ejemplos y plantilla",
                     "Guia gratuita para escribir una nota de prensa: que es, estructura, ejemplos reales, "
                     "plantilla descargable, formato y como enviarla a los medios.",
-                    cuerpo, [bar_ld], "/guia/")
+                    cuerpo,
+                    [bar_ld, articulo_schema(
+                        "Guia completa de la nota de prensa",
+                        "Guia gratuita para escribir y enviar una nota de prensa.",
+                        "/guia/", FECHA_ISO)],
+                    "/guia/")
 
 
 def estructura():

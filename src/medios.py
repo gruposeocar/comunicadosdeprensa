@@ -359,6 +359,11 @@ def monograma(nombre):
             .format(c=color, t=txt))
 
 
+def _enlaces_comunidades():
+    from territorio import enlaces_html  # import local: territorio importa este modulo
+    return enlaces_html()
+
+
 def directorio():
     bar, bar_ld = migas([("Inicio", "/"), ("Directorio de medios", None)])
     ambitos = sorted(set(m[2] for m in MEDIOS))
@@ -421,6 +426,12 @@ redactor que cubre tu tema y escribirle a el: te lo explicamos en
 </table>
 
 <div style="max-width:760px;margin-top:46px">
+<h2>Medios por comunidad autonoma</h2>
+<p>Si lo que buscas es prensa de tu zona, cada comunidad tiene su propia pagina con sus medios, a cuales conviene escribir y lo que cuesta publicar alli.</p>
+{comunidades}
+</div>
+
+<div style="max-width:760px;margin-top:46px">
 <h2>Como usar este directorio</h2>
 <ol>
   <li><strong>Filtra por tu provincia.</strong> La prensa local publica mucho mas que la nacional y tiene
@@ -460,6 +471,7 @@ function filtra(){{
 }}
 </script>
 """.format(bar=bar, total=len(MEDIOS), opa=opciones_a, ops=opciones_s,
+           comunidades=_enlaces_comunidades(),
            filas="\n".join(filas), faq=faq)
 
     lista_ld = {

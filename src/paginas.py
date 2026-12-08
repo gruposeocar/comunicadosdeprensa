@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Paginas comerciales"""
 from build import (escribir, migas, faq_html, FORMULARIO, CAJA_LATERAL,
-                   ORG, servicio_schema, articulo_schema)
+                   ORG, servicio_schema, articulo_schema, catalogo_schema)
 from graficos import proceso, tasa_publicacion
 from planes import tarjetas, franja_descuentos
 
@@ -271,9 +271,7 @@ def home():
     return escribir("/", "Comunicado de prensa: redaccion, publicacion y envio a medios",
                     "Escribimos y publicamos tu comunicado de prensa en 50 periodicos digitales como minimo, "
                     "con enlace a tu web. Desde 179 euros al mes, sin permanencia.",
-                    cuerpo, [ORG, faq_ld,
-                             servicio_schema("Redaccion y publicacion garantizada de comunicados de prensa",
-                                             "Redaccion periodistica y publicacion garantizada en periodicos digitales.", 179)])
+                    cuerpo, [ORG, faq_ld, catalogo_schema()])
 
 
 def pagina_servicio(ruta, h1, titulo, desc, entradilla, secciones, preguntas, activo="",

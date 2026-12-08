@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Seccion de comunicados por categoria. Contenido propio en cada una."""
 from build import escribir, migas, faq_html, FORMULARIO, CAJA_LATERAL, articulo_schema
+from notas import listado_html
 
 # slug, nombre, titulo-h1, que es noticia, que no, consejo
 CATS = [
@@ -291,10 +292,7 @@ sector y la diferencia entre ellos explica casi todo:</p>
 <a href="/medios/">directorio de medios</a>.</p>
 
 <h2>Publicaciones recientes</h2>
-<p style="color:var(--tinta-3);border:1px dashed var(--linea);border-radius:var(--radio);
-   padding:20px;background:var(--crema)">Aqui apareceran las notas de prensa de {nombre_min} que
-publiquemos. Si quieres que la tuya sea de las primeras, el plan basico son 179&nbsp;&euro; al mes con
-publicacion garantizada en 50 medios.</p>
+{publicaciones}
 
 <h2>Como enviamos tu nota</h2>
 <p>La redactamos a partir de lo que nos cuentes, te la pasamos para que la apruebes y la publicamos con
@@ -309,6 +307,7 @@ Puedes ver el detalle en <a href="/precios/">precios</a>.</p>
 {caja}
 </div></div></main>
 """.format(bar=bar, nombre=nombre, nombre_min=nombre.lower(), intro=intro, lis=lis,
+           publicaciones=listado_html(slug, nombre),
            no=no_noticia, consejo=consejo, otras=otras, faq=faq, caja=CAJA_LATERAL,
            tm=tm, tb1=tb1, tb2=tb2, cuando=cuando, errores=errores, medios_txt=medios_txt)
     ruta = "/comunicados/{}/".format(slug)
@@ -344,6 +343,25 @@ economia</a>, que recoge todo lo que no es de un sector concreto.</p>
 </div>
 
 <div style="max-width:760px;margin-top:50px">
+<h2 id="enviar">Envianos tu nota de prensa</h2>
+<p>Publicamos aqui notas de prensa originales de empresas y profesionales. Las condiciones son estas,
+y no tienen letra pequena:</p>
+<ul>
+  <li><strong>Solo notas originales.</strong> No copiamos notas de otros portales ni de agencias. Si la
+  tuya ya esta publicada en otro sitio, no nos sirve.</li>
+  <li><strong>Tiene que haber noticia.</strong> Un hecho concreto, con fecha, lugar y datos. Si vemos
+  que no da, te lo decimos y te explicamos como enfocarla.</li>
+  <li><strong>Publicacion gratuita con enlace nofollow.</strong> Si la nota encaja, la publicamos sin
+  coste en su categoria, con el enlace a tu web marcado como nofollow.</li>
+  <li><strong>El enlace seguido se paga.</strong> Si quieres que el enlace cuente para posicionamiento,
+  es un servicio de pago: lo tienes en <a href="/comprar-enlaces-prensa/">enlaces en prensa</a>.</li>
+  <li><strong>Publicamos lo que nos mandas.</strong> Corregimos erratas y formato, pero el contenido es
+  tuyo y la responsabilidad de lo que afirma, tambien.</li>
+</ul>
+<p>Para enviarla, escribenos desde el <a href="/contacto/">formulario de contacto</a> con la nota en el
+cuerpo del mensaje. Si prefieres que la escribamos nosotros y que ademas salga en medios de verdad,
+eso es el <a href="/precios/">servicio de pago</a>, desde 95&nbsp;&euro; la nota suelta.</p>
+
 <h2>Lo que comparten todos los sectores</h2>
 <p>Cambian los medios y cambia el calendario, pero el criterio que aplica un periodista es el mismo en
 los diez: <strong>hay noticia cuando el hecho le importa a alguien que no te conoce</strong>. Todo lo
