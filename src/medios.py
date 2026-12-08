@@ -270,6 +270,74 @@ MEDIOS = [
     ("Diario de Ibiza", "diariodeibiza.es", "Baleares", "Generalista"),
     ("El Faro de Ceuta", "elfarodeceuta.es", "Ceuta", "Generalista"),
     ("Melilla Hoy", "melillahoy.es", "Melilla", "Generalista"),
+
+    # --- Ampliacion: prensa provincial y regional ---
+    ("Málaga Hoy", "malagahoy.es", "Malaga", "Generalista"),
+    ("Diario Córdoba", "diariocordoba.com", "Cordoba", "Generalista"),
+    ("Diario Jaén", "diariojaen.es", "Jaen", "Generalista"),
+    ("El Día de Valladolid", "eldiadevalladolid.com", "Valladolid", "Generalista"),
+    ("Burgos Conecta", "burgosconecta.es", "Burgos", "Generalista"),
+    ("Salamanca RTV al Día", "salamancartvaldia.es", "Salamanca", "Generalista"),
+    ("Zamora 24 Horas", "zamora24horas.com", "Zamora", "Generalista"),
+    ("El Adelantado de Segovia", "eladelantado.com", "Segovia", "Generalista"),
+    ("Nueva Alcarria", "nuevaalcarria.com", "Guadalajara", "Generalista"),
+    ("La Tribuna de Ciudad Real", "latribunadeciudadreal.es", "Ciudad Real", "Generalista"),
+    ("Diario del Alto Aragón", "diariodelaltoaragon.es", "Huesca", "Generalista"),
+    ("Diario de Teruel", "diariodeteruel.es", "Teruel", "Generalista"),
+    ("Aragón Digital", "aragondigital.es", "Aragon", "Generalista"),
+    ("Noticias de Álava", "noticiasdealava.eus", "Araba", "Generalista"),
+    ("Naiz", "naiz.eus", "Pais Vasco", "Generalista"),
+    ("Rioja2", "rioja2.com", "La Rioja", "Generalista"),
+    ("Cantabria Económica", "cantabriaeconomica.com", "Cantabria", "Economia"),
+    ("Región Digital", "regiondigital.com", "Extremadura", "Generalista"),
+    ("Canarias Ahora", "canariasahora.es", "Las Palmas", "Generalista"),
+    ("El Faro de Melilla", "elfarodemelilla.es", "Melilla", "Generalista"),
+    ("Ceuta Actualidad", "ceutaactualidad.com", "Ceuta", "Generalista"),
+    ("El Punt Avui", "elpuntavui.cat", "Cataluna", "Generalista"),
+    ("Vilaweb", "vilaweb.cat", "Cataluna", "Generalista"),
+    ("Betevé", "beteve.cat", "Barcelona", "Generalista"),
+    ("El Periódico de Aquí", "elperiodicodeaqui.com", "Valencia", "Generalista"),
+    ("GCiencia", "gciencia.com", "Galicia", "Ciencia"),
+
+    # --- Ampliacion: deporte ---
+    ("Marca", "marca.com", "Nacional", "Deporte"),
+    ("AS", "as.com", "Nacional", "Deporte"),
+    ("Mundo Deportivo", "mundodeportivo.com", "Nacional", "Deporte"),
+    ("Relevo", "relevo.com", "Nacional", "Deporte"),
+    ("2Playbook", "2playbook.com", "Nacional", "Deporte"),
+
+    # --- Ampliacion: economia, finanzas y pymes ---
+    ("FundsPeople", "fundspeople.com", "Nacional", "Finanzas"),
+    ("El Mundo Financiero", "elmundofinanciero.com", "Nacional", "Finanzas"),
+    ("El Blog Salmón", "elblogsalmon.com", "Nacional", "Economia"),
+    ("CEPYME News", "cepymenews.es", "Nacional", "Pymes"),
+    ("Pymes y Autónomos", "pymesyautonomos.com", "Nacional", "Pymes"),
+    ("Franquicias Hoy", "franquiciashoy.es", "Nacional", "Franquicias"),
+
+    # --- Ampliacion: seguros ---
+    ("INESE", "inese.es", "Nacional", "Seguros"),
+    ("Grupo Aseguranza", "grupoaseguranza.com", "Nacional", "Seguros"),
+
+    # --- Ampliacion: moda, distribucion y gastronomia ---
+    ("Modaes", "modaes.com", "Nacional", "Moda"),
+    ("Food Retail & Service", "foodretail.es", "Nacional", "Distribucion"),
+    ("InfoRetail", "revistainforetail.com", "Nacional", "Distribucion"),
+    ("Diario de Gastronomía", "diariodegastronomia.com", "Nacional", "Gastronomia"),
+
+    # --- Ampliacion: inmobiliario ---
+    ("EjePrime", "ejeprime.com", "Nacional", "Inmobiliario"),
+
+    # --- Ampliacion: educacion ---
+    ("Magisnet", "magisnet.com", "Nacional", "Educacion"),
+    ("Educación 3.0", "educaciontrespuntocero.com", "Nacional", "Educacion"),
+
+    # --- Ampliacion: medio ambiente y ciencia ---
+    ("iAgua", "iagua.es", "Nacional", "Medio ambiente"),
+    ("Residuos Profesional", "residuosprofesional.com", "Nacional", "Medio ambiente"),
+    ("Agencia SINC", "agenciasinc.es", "Nacional", "Ciencia"),
+
+    # --- Ampliacion: logistica ---
+    ("Transporte 3", "transporte3.com", "Nacional", "Logistica"),
 ]
 
 
