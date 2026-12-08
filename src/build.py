@@ -165,27 +165,106 @@ ORG = {
 }
 
 
+AUTOR = {
+    "@type": "Person",
+    "name": "Diego Sánchez",
+    "jobTitle": "Responsable de ComunicadosdePrensa.es",
+    "url": SITE + "/contacto/",
+}
+
+EDITOR = {
+    "@type": "Organization",
+    "name": "ComunicadosdePrensa.es",
+    "url": SITE,
+    "logo": {"@type": "ImageObject", "url": SITE + "/favicon.svg"},
+    "parentOrganization": {"@type": "Organization", "name": "Grupo Seocar S.L."},
+}
+
+# (nombre, precio, unidad, que incluye) — los mismos numeros que se ven en pantalla
+PLANES_LD = [
+    ("Plan Basico", 179, "MON", "Redaccion y publicacion garantizada en 50 medios digitales al mes"),
+    ("Plan Alcance", 349, "MON", "Redaccion y publicacion garantizada en 70 medios digitales al mes, "
+                                 "con distribucion por agencia nacional"),
+    ("Plan Autoridad", 599, "MON", "Redaccion y publicacion garantizada en 80 medios digitales al mes, "
+                                   "con distribucion por dos agencias nacionales"),
+]
+
+SUELTAS_LD = [
+    ("Nota de prensa suelta", 95, "Redaccion periodistica y publicacion basica de una nota"),
+    ("Nota de prensa con distribucion", 195, "Redaccion y distribucion segmentada a medios"),
+    ("Campana de prensa completa", 395, "Redaccion, distribucion ampliada e informe de repercusion"),
+]
+
+
+def _oferta(nombre, precio, desc, unidad=None):
+    o = {
+        "@type": "Offer",
+        "name": nombre,
+        "description": desc,
+        "price": str(precio),
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": SITE + "/precios/",
+        "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": str(precio),
+            "priceCurrency": "EUR",
+            "valueAddedTaxIncluded": False,
+        },
+    }
+    if unidad:
+        o["priceSpecification"]["billingDuration"] = 1
+        o["priceSpecification"]["billingIncrement"] = 1
+        o["priceSpecification"]["unitCode"] = unidad
+    return o
+
+
 def servicio_schema(nombre, desc, precio=None):
     s = {
         "@context": "https://schema.org", "@type": "Service",
         "serviceType": nombre, "name": nombre, "description": desc,
-        "provider": {"@type": "Organization", "name": "ComunicadosdePrensa.es", "url": SITE},
+        "provider": EDITOR,
         "areaServed": {"@type": "Country", "name": "Espana"},
     }
     if precio:
-        s["offers"] = {"@type": "Offer", "price": str(precio), "priceCurrency": "EUR"}
+        s["offers"] = _oferta(nombre, precio, desc)
     return s
 
 
-def articulo_schema(titulo, desc, ruta):
+def catalogo_schema():
+    """Catalogo completo de servicios y precios, para la portada y /precios/."""
     return {
+        "@context": "https://schema.org", "@type": "Service",
+        "serviceType": "Redaccion, publicacion y distribucion de notas de prensa",
+        "name": "Publicacion de notas de prensa con publicacion garantizada",
+        "description": ("Redaccion periodistica, publicacion garantizada en medios digitales con "
+                        "enlace a tu web e informe con el enlace de cada medio."),
+        "provider": EDITOR,
+        "areaServed": {"@type": "Country", "name": "Espana"},
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Planes y tarifas",
+            "itemListElement": (
+                [_oferta(n, p, d, u) for n, p, u, d in PLANES_LD]
+                + [_oferta(n, p, d) for n, p, d in SUELTAS_LD]
+            ),
+        },
+    }
+
+
+def articulo_schema(titulo, desc, ruta, fecha_iso=None):
+    s = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": titulo, "description": desc,
         "mainEntityOfPage": {"@type": "WebPage", "@id": SITE + ruta},
-        "author": {"@type": "Organization", "name": "ComunicadosdePrensa.es"},
-        "publisher": {"@type": "Organization", "name": "ComunicadosdePrensa.es"},
+        "author": AUTOR,
+        "publisher": EDITOR,
         "inLanguage": "es-ES",
     }
+    if fecha_iso:
+        s["datePublished"] = fecha_iso
+        s["dateModified"] = fecha_iso
+    return s
 
 
 FORMULARIO = """

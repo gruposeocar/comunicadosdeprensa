@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Paginas de servicio orientadas a conversion"""
-from build import escribir, migas, faq_html, FORMULARIO, CAJA_LATERAL, servicio_schema, articulo_schema
+from build import (escribir, migas, faq_html, FORMULARIO, CAJA_LATERAL,
+                   servicio_schema, articulo_schema, catalogo_schema)
 from graficos import cobertura, comparativa, proceso, tasa_publicacion
 from paginas import pagina_servicio
 from planes import tarjetas as tarjetas_planes, franja_descuentos
@@ -624,7 +625,5 @@ algo que no va a funcionar.</p>
     return escribir("/precios/", "Precios: planes de notas de prensa desde 179 euros al mes",
                     "Planes mensuales de notas de prensa con publicacion garantizada en 50, 70 u 80 medios "
                     "digitales. Desde 179 euros al mes, sin permanencia y con informe de resultados.",
-                    cuerpo, [bar_ld, faq_ld,
-                             servicio_schema("Publicacion garantizada de notas de prensa",
-                                             "Planes mensuales con publicacion garantizada en medios digitales", 179)],
+                    cuerpo, [bar_ld, faq_ld, catalogo_schema()],
                     "/precios/")
