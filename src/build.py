@@ -86,6 +86,7 @@ BASE = """<!DOCTYPE html>
         <h4>Legal</h4>
         <ul>
           <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="/condiciones-de-contratacion/">Condiciones de contratacion</a></li>
           <li><a href="/privacidad/">Privacidad</a></li>
           <li><a href="/cookies/">Cookies</a></li>
           <li><a href="/contacto/">Contacto</a></li>
@@ -290,6 +291,8 @@ FORMULARIO = """
   <textarea id="f-msg" name="mensaje" placeholder="Que quieres anunciar, en que sector trabajas y si tienes fecha limite."></textarea>
   <button class="btn lg" type="submit">Pedir presupuesto sin compromiso</button>
   <p class="legal">Respondemos en menos de 24&nbsp;horas laborables. Sin compromiso y sin permanencia.
+  Pedir presupuesto no obliga a nada: el contrato solo queda cerrado cuando aceptas el presupuesto por
+  escrito. Puedes leer antes las <a href="/condiciones-de-contratacion/">condiciones de contratacion</a>.
   Tus datos los trata Grupo Seocar S.L. para responderte. Mas informacion en la <a href="/privacidad/">politica de privacidad</a>.</p>
 </form>
 """
