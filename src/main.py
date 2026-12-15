@@ -47,6 +47,7 @@ rutas.extend(territorio.todas())
 # Legal
 rutas.append(legal.contacto())
 rutas.append(legal.aviso_legal())
+rutas.append(legal.condiciones())
 rutas.append(legal.privacidad())
 rutas.append(legal.cookies())
 
