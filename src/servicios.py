@@ -109,7 +109,8 @@ conviene distinguirlas porque el precio y el resultado son muy distintos:</p>
   <tr><td>Un enlace en un medio concreto</td><td><a href="/comprar-enlaces-prensa/">Publicacion patrocinada</a></td><td>Segun medio</td></tr>
 </table>
 <p>Las dos primeras son comunicacion. La tercera es SEO, se contrata por medio y tiene su propia pagina
-porque funciona de otra manera.</p>
+porque funciona de otra manera. Y si lo que te hace falta no es cobertura sino aparecer en el mapa cuando
+alguien busca tu servicio en tu ciudad, eso es <a href="https://ranklocal.es/">SEO local</a> y se trabaja aparte.</p>
 
 <h2>Por que comprarla en vez de escribirla</h2>
 <p>Por el mismo motivo por el que no te haces tu la declaracion de sociedades: se puede, pero el coste
