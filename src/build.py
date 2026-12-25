@@ -16,6 +16,8 @@ NAV = [
 ]
 
 from estilos import CSS  # noqa: E402  (la hoja de estilos vive en estilos.py)
+import hashlib
+CSS_V = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
 
 BASE = """<!DOCTYPE html>
 <html lang="es">
@@ -34,10 +36,9 @@ BASE = """<!DOCTYPE html>
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/estilo.css">
+<link rel="preload" href="/fuentes/inter-latin-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fuentes/space-grotesk-latin-500-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css?v={css_v}">
 {schema}
 </head>
 <body>
@@ -298,6 +299,9 @@ FORMULARIO = """
   Tus datos los trata Grupo Seocar S.L. para responderte. Mas informacion en la <a href="/privacidad/">politica de privacidad</a>.</p>
 </form>
 """
+
+# El ?v= del CSS se resuelve aqui, antes de cualquier BASE.format().
+BASE = BASE.replace("{css_v}", CSS_V)
 
 CAJA_LATERAL = """
 <aside class="aside">
