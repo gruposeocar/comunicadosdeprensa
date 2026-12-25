@@ -127,6 +127,9 @@ article li{margin-bottom:9px}
 .entradilla{font-size:20px;color:var(--tinta-2);line-height:1.6}
 .contenido{max-width:720px}
 .cols{display:grid;grid-template-columns:1fr 330px;gap:56px;align-items:start;padding-top:38px}
+/* Las columnas pueden encogerse por debajo del ancho de su contenido; si no,
+   una tabla ancha estiraba la pagina hacia los lados en el movil. */
+.cols,.cols>*{min-width:0}
 
 /* caja lateral */
 .aside{position:sticky;top:90px}
@@ -191,6 +194,9 @@ article li{margin-bottom:9px}
 
 /* tablas */
 table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}
+/* Movil: las tablas anchas se deslizan dentro de su caja en vez de empujar
+   la pagina hacia los lados. */
+@media(max-width:760px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14px}}
 th{text-align:left;padding:13px 14px;background:var(--crema);border-bottom:1px solid var(--linea);
   font-weight:600;font-family:var(--display);font-size:14px}
 td{padding:13px 14px;border-bottom:1px solid var(--linea);vertical-align:top;color:var(--tinta-2)}
@@ -278,4 +284,14 @@ footer.pie a:hover{color:#fff}
   .top .wrap{gap:12px}
   .top .btn{padding:9px 13px;font-size:13.5px;white-space:nowrap}
   .logo-txt{font-size:15px}
+}
+/* Movil estrecho: la cabecera (logo + boton + menu) y el pie a dos columnas
+   no cabian y la pagina se movia hacia los lados. */
+@media(max-width:560px){
+  .pie-rejilla{grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:400px){
+  .top .wrap{gap:8px}
+  .logo-txt{font-size:13.5px}
+  .top .btn{white-space:normal;padding:8px 10px;font-size:12.5px;line-height:1.25}
 }
