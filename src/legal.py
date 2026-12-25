@@ -276,10 +276,9 @@ articulo 22.2 de la LSSI y la guia de la Agencia Espanola de Proteccion de Datos
 <h2>Servicios de terceros</h2>
 <p>El formulario de contacto se procesa mediante un servicio externo de envio de formularios, que trata
 unicamente los datos que tu introduces para hacernoslos llegar.</p>
-<p>Las tipografias de la web se cargan desde Google Fonts. No instalan cookies, pero tu navegador se
-conecta a servidores de Google, que reciben tu direccion IP para poder servir los archivos. Si no
-quieres esa conexion, puedes bloquear fonts.googleapis.com y fonts.gstatic.com en tu navegador: la web
-sigue funcionando con las tipografias del sistema.</p>
+<p>Las tipografias de la web se sirven desde este mismo dominio. Tu navegador no se conecta a
+Google ni a ningun otro servidor de terceros para cargarlas, asi que nadie fuera de esta web recibe tu
+direccion IP por ese motivo.</p>
 <p>Los enlaces a medios de comunicacion que aparecen en el directorio llevan a webs de terceros que si
 pueden utilizar cookies propias. Te recomendamos consultar sus respectivas politicas.</p>
 
