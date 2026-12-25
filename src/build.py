@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+GA_TAG = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-YS4TGE2FR8"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-YS4TGE2FR8\');</script>'
+
 """Generador estatico de comunicadosdeprensa.es"""
 import os, re, shutil, html, json
 
@@ -40,6 +42,7 @@ BASE = """<!DOCTYPE html>
 <link rel="preload" href="/fuentes/space-grotesk-latin-500-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/estilo.css?v={css_v}">
 {schema}
+{GA_TAG}
 </head>
 <body>
 <header class="top">
