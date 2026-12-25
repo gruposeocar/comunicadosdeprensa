@@ -9,6 +9,35 @@ FECHA_ISO = "2026-12-08"
 AUTOR_NOMBRE = "Diego Sánchez"
 
 
+# Indice de guias para el bloque «Otras guias» del final de cada una. Nace de la
+# auditoria SEO del 25/12/2026: las guias tenian 3 o 4 enlaces internos en el
+# cuerpo y no se citaban entre ellas.
+OTRAS_GUIAS = [
+    ("/guia/que-es-una-nota-de-prensa/", "Qué es una nota de prensa", "Para qué sirve y qué la diferencia de un anuncio"),
+    ("/guia/como-hacer-una-nota-de-prensa/", "Cómo hacer una nota de prensa", "El paso a paso, desde la noticia hasta el envío"),
+    ("/guia/estructura-de-una-nota-de-prensa/", "Estructura de una nota de prensa", "Titular, entradilla, cuerpo, cita y datos de contacto"),
+    ("/guia/formato-nota-de-prensa/", "Formato de una nota de prensa", "Extensión, tipografía y cómo se manda al medio"),
+    ("/guia/plantilla-nota-de-prensa/", "Plantilla de nota de prensa", "Un modelo listo para rellenar"),
+    ("/guia/ejemplos-de-notas-de-prensa/", "Ejemplos de notas de prensa", "Casos reales comentados"),
+    ("/guia/nota-de-prensa-evento/", "Nota de prensa de un evento", "Qué cambia cuando convocas a los medios"),
+    ("/guia/diferencia-nota-y-comunicado/", "Nota o comunicado", "En qué se diferencian y cuándo usar cada uno"),
+    ("/guia/nota-de-prensa-en-ingles/", "Nota de prensa en inglés", "Qué cambia al escribirla para medios de fuera"),
+]
+
+
+def otras_guias_html(ruta_actual, cuantas=3):
+    """Tres guias distintas de la actual, rotando segun su posicion en la lista."""
+    rutas = [g[0] for g in OTRAS_GUIAS]
+    i = rutas.index(ruta_actual) if ruta_actual in rutas else 0
+    elegidas = [OTRAS_GUIAS[(i + n) % len(OTRAS_GUIAS)] for n in range(1, cuantas + 1)]
+    li = "".join(
+        '<li style="margin-bottom:10px"><a href="{0}"><strong>{1}</strong></a><span style="display:block;color:var(--tinta-3);font-size:14px">{2}</span></li>'.format(a, b, c)
+        for a, b, c in elegidas)
+    return ('<div style="margin-top:40px;padding-top:28px;border-top:1px solid var(--linea)">'
+            '<h2 style="font-size:20px;margin-bottom:14px">Otras guias</h2>'
+            '<ul style="list-style:none;padding:0;margin:0">' + li + '</ul></div>')
+
+
 def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas,
          actualizado=FECHA_REVISION, fecha_iso=FECHA_ISO):
     bar, bar_ld = migas([("Inicio", "/"), ("Guia", "/guia/"), (h1, None)])
@@ -24,6 +53,7 @@ def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas,
    de ComunicadosdePrensa.es &middot; Actualizado el {act}</p>
 {cuerpo}
 {faq}
+{otras}
 <div class="card" style="margin-top:44px">
   <h3>Prefieres que lo hagamos nosotros</h3>
   <p>Escribimos la nota, la publicamos y la enviamos a los medios de tu sector. Desde 95&nbsp;&euro;, sin permanencia.</p>
@@ -33,7 +63,8 @@ def guia(ruta, h1, titulo, desc, entradilla, cuerpo_html, preguntas,
 {caja}
 </div></div></main>
 """.format(bar=bar, h1=h1, ent=entradilla, act=actualizado, autor=AUTOR_NOMBRE,
-           cuerpo=cuerpo_html, faq=faq, caja=CAJA_LATERAL)
+           cuerpo=cuerpo_html, faq=faq, caja=CAJA_LATERAL,
+           otras=otras_guias_html(ruta))
     return escribir(ruta, titulo, desc, cuerpo,
                     [bar_ld, faq_ld, articulo_schema(titulo, desc, ruta, fecha_iso)], "/guia/", "article")
 
