@@ -303,8 +303,11 @@ FORMULARIO = """
 </form>
 """
 
-# El ?v= del CSS se resuelve aqui, antes de cualquier BASE.format().
+# El ?v= del CSS y la etiqueta de analitica se resuelven aqui,
+# antes de cualquier BASE.format().
 BASE = BASE.replace("{css_v}", CSS_V)
+# Las llaves del javascript se duplican para que BASE.format() las respete.
+BASE = BASE.replace("{GA_TAG}", GA_TAG.replace("{", "{{").replace("}", "}}"))
 
 CAJA_LATERAL = """
 <aside class="aside">

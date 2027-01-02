@@ -196,6 +196,9 @@ MEDIOS = [
     ("Madridiario", "madridiario.es", "Madrid", "Generalista"),
     ("Telemadrid", "telemadrid.es", "Madrid", "Generalista"),
     ("Somos Malasana", "somosmalasana.com", "Madrid", "Local"),
+    ("Madrid Actual", "madridactual.es", "Madrid", "Generalista"),
+    ("Gacetín Madrid", "gacetinmadrid.com", "Madrid", "Local"),
+    ("Madridinforma", "madridinforma.es", "Madrid", "Generalista"),
     # Nacionales, ampliacion
     ("El Plural", "elplural.com", "Nacional", "Generalista"),
     ("The Objective", "theobjective.com", "Nacional", "Generalista"),

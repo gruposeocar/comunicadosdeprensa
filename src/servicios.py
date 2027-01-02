@@ -176,7 +176,7 @@ permanencia ni renovacion automatica. Si el resultado no se parece a lo acordado
     ]
     return pagina_servicio(
         "/comprar-nota-de-prensa/", "Comprar una nota de prensa",
-        "Comprar nota de prensa: precios y que incluye cada opcion",
+        "Comprar nota de prensa: precios y qué incluye cada opción",
         "Compra tu nota de prensa redactada por periodistas desde 95 euros. Publicacion, distribucion a "
         "medios e informe incluidos. Sin permanencia y con factura.",
         "Te la escribimos, la publicamos y la enviamos a los medios. Pagas por trabajo, no por suscripcion, "
@@ -237,10 +237,10 @@ sector y provincia, envio individual, seguimiento y el informe con lo que ha sal
     ]
     return pagina_servicio(
         "/enviar-nota-de-prensa/", "Enviar una nota de prensa a los medios",
-        "Enviar nota de prensa a medios: a quien, como y cuando",
-        "Como enviar una nota de prensa para que la publiquen: a que periodista, en que formato, que dia "
-        "y a que hora. Y el servicio de envio segmentado desde 195 euros.",
-        "A quien enviarla, en que formato y en que momento. Y si prefieres no hacerlo tu, lo hacemos "
+        "Enviar nota de prensa a medios: a quién, cómo y cuándo",
+        "Cómo enviar una nota de prensa para que la publiquen: a qué periodista, en qué formato, qué día "
+        "y a qué hora. Y el servicio de envio segmentado desde 195 euros.",
+        "A quién enviarla, en qué formato y en qué momento. Y si prefieres no hacerlo tú, lo hacemos "
         "nosotros con envio individual a los medios de tu sector.",
         sec, preguntas, precio=195)
 
@@ -312,11 +312,11 @@ cuando el tema encaja. Ademas la enviamos a los periodistas del sector. El detal
          "Un portal publica lo que le mandas. Eso hace que un enlace o una mencion en un medio valgan mucho mas."),
     ]
     return pagina_servicio(
-        "/donde-publicar-notas-de-prensa/", "Donde publicar notas de prensa en Espana",
-        "Donde publicar notas de prensa: portales, medios y precios",
-        "Las cuatro vias para publicar una nota de prensa en Espana, con lo que cuesta cada una y lo que "
+        "/donde-publicar-notas-de-prensa/", "Dónde publicar notas de prensa en Espana",
+        "Dónde publicar notas de prensa: portales, medios y precios",
+        "Las cuatro vías para publicar una nota de prensa en Espana, con lo que cuesta cada una y lo que "
         "consigues de verdad. Incluye directorio de medios por provincia.",
-        "Portales, medios, envio directo o agencia. Que te da cada via, cuanto cuesta y cual te conviene "
+        "Portales, medios, envio directo o agencia. Qué te da cada vía, cuánto cuesta y cuál te conviene "
         "segun lo que busques.",
         sec, preguntas)
 
@@ -392,17 +392,17 @@ son 95&nbsp;&euro; y no tiene permanencia.</p>
     ]
     return pagina_servicio(
         "/notas-de-prensa-gratis/", "Publicar notas de prensa gratis",
-        "Notas de prensa gratis: como publicarla sin pagar (y que esperar)",
-        "Como publicar una nota de prensa gratis en Espana: envio directo a periodistas y portales "
-        "gratuitos. Que consigues con cada via y cuando conviene pagar.",
-        "Se puede publicar sin pagar, y te contamos exactamente como. Tambien te contamos que esperar de "
-        "cada via, porque no todas sirven para lo mismo.",
+        "Notas de prensa gratis: cómo publicarla sin pagar (y qué esperar)",
+        "Cómo publicar una nota de prensa gratis en Espana: envio directo a periodistas y portales "
+        "gratuitos. Qué consigues con cada vía y cuándo conviene pagar.",
+        "Se puede publicar sin pagar, y te contamos exactamente cómo. Tambien te contamos qué esperar de "
+        "cada vía, porque no todas sirven para lo mismo.",
         sec, preguntas)
 
 
 def nota_pilar():
     sec = """
-<h2>Que es una nota de prensa</h2>
+<h2>Qué es una nota de prensa</h2>
 <p>Una nota de prensa es un texto breve, escrito con criterio periodistico, que una empresa o
 institucion envia a los medios para anunciar un hecho que considera noticiable. No se escribe para que
 lo lea el publico: se escribe para que un periodista decida convertirlo en noticia.</p>
@@ -449,10 +449,10 @@ paso</a> y coge la <a href="/guia/plantilla-nota-de-prensa/">plantilla</a>. Si p
 escribamos nosotros y la distribuyamos, mira los <a href="/precios/">precios</a>.</p>
 """
     preguntas = [
-        ("Que es una nota de prensa",
+        ("Qué es una nota de prensa",
          "Un texto breve con formato periodistico que una empresa envia a los medios para anunciar algo "
          "noticiable, con el objetivo de que un periodista lo convierta en noticia."),
-        ("Cuanto mide una nota de prensa",
+        ("Cuánto mide una nota de prensa",
          "Entre 300 y 500 palabras, una pagina. Mas extension no mejora las posibilidades: las reduce."),
         ("Que diferencia hay entre nota de prensa y comunicado de prensa",
          "En la practica profesional espanola son lo mismo. Algunos reservan comunicado para mensajes "
@@ -462,12 +462,12 @@ escribamos nosotros y la distribuyamos, mira los <a href="/precios/">precios</a>
          "pymes. Tambien puede escribirla el propio empresario si sigue el formato."),
     ]
     return pagina_servicio(
-        "/nota-de-prensa/", "Nota de prensa: que es, como se escribe y donde se envia",
-        "Nota de prensa: que es, estructura, ejemplos y como enviarla",
-        "Que es una nota de prensa, que partes lleva, cuanto debe medir y como enviarla a los medios para "
+        "/nota-de-prensa/", "Nota de prensa: qué es, cómo se escribe y dónde se envía",
+        "Nota de prensa: qué es, estructura, ejemplos y cómo enviarla",
+        "Qué es una nota de prensa, qué partes lleva, cuánto debe medir y cómo enviarla a los medios para "
         "que la publiquen. Con ejemplos, plantilla y directorio de medios.",
         "Todo lo que necesitas saber para escribir una nota de prensa que un periodista lea hasta el "
-        "final: estructura, extension, errores que la hunden y a quien enviarla.",
+        "final: estructura, extension, errores que la hunden y a quién enviarla.",
         sec, preguntas, migas_items=[("Inicio", "/"), ("Nota de prensa", None)])
 
 

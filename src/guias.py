@@ -84,7 +84,7 @@ Publicado entero y gratis: no hay registro, ni correo que dejar, ni PDF que desc
 <div class="rejilla" style="margin-top:44px">
   <div class="caja">
     <div class="num">Empieza aqui</div>
-    <h3><a href="/guia/que-es-una-nota-de-prensa/">Que es una nota de prensa</a></h3>
+    <h3><a href="/guia/que-es-una-nota-de-prensa/">Qué es una nota de prensa</a></h3>
     <p>Para que sirve, quien la lee de verdad y cuando merece la pena enviarla.</p>
   </div>
   <div class="caja">
@@ -332,7 +332,7 @@ alrededor del cuarenta por ciento contienen errores de redaccion periodistica. D
 mayoria de la competencia lo hace mal, y eso es una oportunidad si tu lo haces bien.</p>
 """
     preguntas = [
-        ("Que es una nota de prensa y para que sirve",
+        ("Qué es una nota de prensa y para qué sirve",
          "Es un texto breve con formato periodistico que se envia a los medios para anunciar algo "
          "noticiable. Sirve para conseguir cobertura, credibilidad y contacto con periodistas, no para "
          "vender directamente."),
@@ -347,12 +347,12 @@ mayoria de la competencia lo hace mal, y eso es una oportunidad si tu lo haces b
          "Quien espere ventas inmediatas se va a llevar un chasco."),
     ]
     return guia("/guia/que-es-una-nota-de-prensa/",
-                "Que es una nota de prensa",
-                "Que es una nota de prensa: definicion, para que sirve y cuando enviarla",
-                "Que es una nota de prensa, para que sirve de verdad, quien la lee y en que casos merece "
+                "Qué es una nota de prensa",
+                "Qué es una nota de prensa: definicion, para qué sirve y cuándo enviarla",
+                "Qué es una nota de prensa, para qué sirve de verdad, quién la lee y en qué casos merece "
                 "la pena enviarla. Con los criterios para saber si tienes noticia.",
                 "Un texto para periodistas, no para clientes. Esa distincion explica casi todo lo que hay "
-                "que saber sobre como se escribe y por que la mayoria fracasan.", c, preguntas)
+                "que saber sobre cómo se escribe y por qué la mayoria fracasan.", c, preguntas)
 
 
 def como_hacer():
@@ -425,9 +425,9 @@ donde se pierde la mitad del trabajo. Y si quieres atajar, coge la
          "puedas respaldar con un dato concreto."),
     ]
     return guia("/guia/como-hacer-una-nota-de-prensa/",
-                "Como hacer una nota de prensa paso a paso",
-                "Como hacer una nota de prensa: 7 pasos y checklist final",
-                "Como escribir una nota de prensa en siete pasos, con los errores que hacen que la "
+                "Cómo hacer una nota de prensa paso a paso",
+                "Cómo hacer una nota de prensa: 7 pasos y checklist final",
+                "Cómo escribir una nota de prensa en siete pasos, con los errores que hacen que la "
                 "descarten y una lista de comprobacion antes de enviarla.",
                 "De la idea al texto final en siete pasos. El septimo, recortar un tercio, es el que "
                 "separa una nota decente de una que se publica.", c, preguntas)
