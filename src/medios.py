@@ -174,7 +174,11 @@ MEDIOS = [
     ("El Periodico de Aragon", "elperiodicodearagon.com", "Zaragoza", "Generalista"),
     ("La Nueva Espana", "lne.es", "Asturias", "Generalista"),
     ("El Comercio", "elcomercio.es", "Asturias", "Generalista"),
+    ("Asturias Mundial", "asturiasmundial.com", "Asturias", "Generalista"),
+    ("miGijón", "migijon.com", "Asturias", "Local"),
     ("El Diario Montanes", "eldiariomontanes.es", "Cantabria", "Generalista"),
+    ("ALERTA El Diario de Cantabria", "eldiarioalerta.com", "Cantabria", "Generalista"),
+    ("Ifomo", "ifomo.es", "Cantabria", "Generalista"),
     ("La Rioja", "larioja.com", "La Rioja", "Generalista"),
     ("Nueve Cuatro Uno", "nuevecuatrouno.com", "La Rioja", "Generalista"),
 

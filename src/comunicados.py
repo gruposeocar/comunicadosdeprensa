@@ -311,8 +311,8 @@ Puedes ver el detalle en <a href="/precios/">precios</a>.</p>
            no=no_noticia, consejo=consejo, otras=otras, faq=faq, caja=CAJA_LATERAL,
            tm=tm, tb1=tb1, tb2=tb2, cuando=cuando, errores=errores, medios_txt=medios_txt)
     ruta = "/comunicados/{}/".format(slug)
-    titulo = "Notas de prensa de {}: que publicar y donde".format(nombre.lower())
-    desc = ("Que se considera noticia en {} y que no, con los medios que lo publican y como enviar tu "
+    titulo = "Notas de prensa de {}: qué publicar y dónde".format(nombre.lower())
+    desc = ("Qué se considera noticia en {} y qué no, con los medios que lo publican y cómo enviar tu "
             "nota de prensa del sector.".format(nombre.lower()))
     return escribir(ruta, titulo, desc, cuerpo,
                     [bar_ld, faq_ld, articulo_schema(titulo, desc, ruta)], "/comunicados/", "article")
@@ -332,7 +332,7 @@ def indice():
 <main><div class="wrap">
 <article style="max-width:760px;padding-top:26px">
 <h1>Comunicados por categoria</h1>
-<p class="entradilla">Que se considera noticia en cada sector, que se descarta siempre y como enfocar tu
+<p class="entradilla">Qué se considera noticia en cada sector, qué se descarta siempre y cómo enfocar tu
 nota para que un periodista la lea entera. Una guia por categoria, y debajo las notas que vamos publicando.</p>
 <p>Si no sabes en cual encaja lo tuyo, empieza por <a href="/comunicados/empresas/">empresas y
 economia</a>, que recoge todo lo que no es de un sector concreto.</p>
@@ -402,7 +402,7 @@ consulta no se cobra.</p>
 </div></main>
 """.format(bar=bar, tarjetas=tarjetas)
     return escribir("/comunicados/", "Comunicados de prensa por categoria y sector",
-                    "Que es noticia en cada sector y como enfocar tu nota de prensa: inmobiliario, "
+                    "Qué es noticia en cada sector y cómo enfocar tu nota de prensa: inmobiliario, "
                     "tecnologia, salud, energia, legal, turismo, formacion y mas.",
                     cuerpo, [bar_ld], "/comunicados/")
 

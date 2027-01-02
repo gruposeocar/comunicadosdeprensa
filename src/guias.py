@@ -172,8 +172,8 @@ ejemplos enteros y la plantilla completa.</p>
 </div></main>
 """.format(bar=bar)
     return escribir("/guia/", "Guia completa de la nota de prensa: estructura, ejemplos y plantilla",
-                    "Guia gratuita para escribir una nota de prensa: que es, estructura, ejemplos reales, "
-                    "plantilla descargable, formato y como enviarla a los medios.",
+                    "Guia gratuita para escribir una nota de prensa: qué es, estructura, ejemplos reales, "
+                    "plantilla descargable, formato y cómo enviarla a los medios.",
                     cuerpo,
                     [bar_ld, articulo_schema(
                         "Guia completa de la nota de prensa",
@@ -506,6 +506,6 @@ periodista lo archiva y lo busca luego.</p>
                 "Formato de una nota de prensa",
                 "Formato de nota de prensa: extension, tipografia y envio",
                 "El formato que esperan las redacciones: extension, tipografia, margenes, imagenes, nombre "
-                "de archivo y como enviarla por correo.",
+                "de archivo y cómo enviarla por correo.",
                 "Cada convencion de formato existe porque le ahorra tiempo al que la recibe. Esto es lo que "
                 "espera una redaccion, incluido el detalle de las tres almohadillas.", c, preguntas)

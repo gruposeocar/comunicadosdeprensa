@@ -147,8 +147,8 @@ mediante certificado SSL.</p>
 """.format(emp=EMPRESA, dir=DIR, mail=MAIL)
     return simple("/privacidad/", "Politica de privacidad",
                   "Politica de privacidad | ComunicadosdePrensa.es",
-                  "Como tratamos tus datos personales: finalidades, base legal, plazos de conservacion y "
-                  "como ejercer tus derechos.", c)
+                  "Cómo tratamos tus datos personales: finalidades, base legal, plazos de conservacion y "
+                  "cómo ejercer tus derechos.", c)
 
 
 

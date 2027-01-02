@@ -162,6 +162,7 @@ PARES = {
     "optimizacion": "optimización",
     "prevencion": "prevención",
     "restauracion": "restauración",
+    "imagenes": "imágenes", "termino": "término", "terminos": "términos",
     "Motorpasion": "Motorpasión",
     "YMAS": "YMÁS",
     "previsión": "previsión",

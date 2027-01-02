@@ -81,14 +81,14 @@ los especializados que cubran tu actividad.{sect_extra}</p>
 nacionales; la apertura de un local, una obra o una contratacion en la zona rinde mucho mas en la
 prensa de aqui, que tiene menos competencia por el espacio y mas interes en lo local.</p>
 
-<h2>Que hacemos nosotros</h2>
+<h2>Qué hacemos nosotros</h2>
 <p>Escribimos la nota con formato periodistico y la publicamos con enlace a tu web. El plan Basico
 cubre 50 medios digitales por 179&nbsp;&euro; al mes, y si solo quieres una nota concreta, sin plan,
 son 95&nbsp;&euro;. En los dos casos recibes el informe con el enlace de cada medio donde ha salido.</p>
 <p>La publicacion esta garantizada por contrato: si tu nota no sale en el numero de medios contratado,
 te devolvemos el dinero. Puedes ver el detalle en <a href="/precios/">precios</a>.</p>
 
-<h2>Que es noticia aqui y que no</h2>
+<h2>Qué es noticia aqui y qué no</h2>
 <p>En la prensa {gentilicio} entran bien la apertura de una sede o un local, una contratacion
 relevante, una inversion, un premio, un acuerdo con otra empresa de la zona, un dato propio sobre el
 sector en esta comunidad o la participacion en una feria. No entra que tu empresa exista, que tengas
@@ -104,7 +104,7 @@ web nueva o que estes contento con tu equipo. Si dudas de si tu caso da para not
          "Una nota suelta cuesta 95 euros y el plan mensual, 179 euros al mes por 50 medios digitales. "
          "Los planes de 349 y 599 euros al mes amplian a 70 y 80 medios y anaden distribucion por "
          "agencia nacional. Todos los precios son sin IVA y sin permanencia."),
-        ("Publicais solo en medios de {}".format(nombre),
+        ("Publicáis solo en medios de {}".format(nombre),
          "No. La publicacion garantizada se reparte entre medios digitales de toda Espana, y dentro de "
          "ese reparto entran los de aqui cuando la noticia es local. Si lo que quieres es cobertura "
          "exclusivamente en esta comunidad, dinoslo al pedir el presupuesto."),
@@ -120,9 +120,10 @@ web nueva o que estes contento con tu equipo. Si dudas de si tu caso da para not
     ]
 
     titulo = "Publicar una nota de prensa en {}: {} medios y precios".format(nombre, total)
-    desc = ("Como publicar una nota de prensa en {}: los {} medios de {} que tenemos localizados, a "
-            "cuales escribir y cuanto cuesta publicarla con garantia desde 95 euros.".format(
-                nombre, total, prov_txt))
+    # Sin la lista de provincias: con ella la description se iba a 250 caracteres y Google
+    # la cortaba. Las provincias siguen en el H2 y en la tabla de la propia pagina.
+    desc = ("Cómo publicar una nota de prensa en {}: los {} medios que tenemos localizados, a "
+            "cuáles escribir y cuánto cuesta con garantía desde 95 euros.".format(nombre, total))
 
     return pagina_servicio(
         ruta, h1, titulo, desc,

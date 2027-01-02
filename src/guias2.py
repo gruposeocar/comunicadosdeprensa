@@ -311,7 +311,7 @@ las tres notas y la gestion de entrevistas.</p>
     return guia("/guia/nota-de-prensa-evento/",
                 "Nota de prensa para un evento",
                 "Nota de prensa de un evento: las 3 que hay que enviar",
-                "Como hacer la nota de prensa de un evento: convocatoria, nota del dia y balance posterior. "
+                "Cómo hacer la nota de prensa de un evento: convocatoria, nota del dia y balance posterior. "
                 "Con ejemplo de convocatoria y los plazos de cada una.",
                 "Un evento lleva tres notas, no una. Convocatoria, la del dia y la de balance, cada una con "
                 "su objetivo y su plazo.", c, preguntas)
@@ -380,7 +380,7 @@ estructura</a> y en los <a href="/guia/ejemplos-de-notas-de-prensa/">ejemplos</a
     return guia("/guia/diferencia-nota-y-comunicado/",
                 "Nota de prensa y comunicado de prensa: la diferencia",
                 "Diferencia entre nota de prensa y comunicado de prensa",
-                "Si nota de prensa y comunicado de prensa son lo mismo, cuando se usa cada termino y que "
+                "Si nota de prensa y comunicado de prensa son lo mismo, cuándo se usa cada termino y qué "
                 "cambia de verdad en la redaccion cuando se trata de una crisis.",
                 "Son lo mismo, con un matiz que solo importa en situaciones de crisis. Aqui esta la "
                 "distincion y cuando conviene aplicarla.", c, preguntas)
