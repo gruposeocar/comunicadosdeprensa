@@ -30,6 +30,13 @@ su sustitución: o se pasa como argumento en `escribir()`, o se resuelve con un
 hace que `main.py` falle entero. Si el texto que se inserta lleva llaves (por
 ejemplo javascript), hay que duplicarlas para que `BASE.format()` las respete.
 
+## Despliegue
+
+Hostinger tiene el repositorio conectado con implementación automática de
+`main` sobre `public_html`: lo que entra en `main` se publica en segundos. No
+hay GitHub Actions ni ningún paso manual, así que no hay nada que comprobar con
+`gh run`. Para deshacer algo ya publicado, `git revert` del commit y subirlo.
+
 ## Ficheros del generador
 
 | Fichero | Contenido |
@@ -55,15 +62,18 @@ acentuar `acentos.py`, porque dependen del contexto: se escriben ya con tilde
 en el texto del generador.
 
 Una comunidad solo genera su página si el directorio tiene al menos `MINIMO`
-medios suyos (`territorio.py`). Ampliar `medios.py` crea páginas nuevas solo.
+medios suyos (`territorio.py`), así que ampliar `medios.py` da páginas nuevas
+por sí solo, sin tocar nada más.
 
 ## Pendiente
 
 - Crear la cuenta de correo `hola@comunicadosdeprensa.es` en Hostinger (el
   formulario de contacto envía ahí).
-- Ampliar el directorio de medios por tandas verificadas. Faltan medios de
-  Asturias, Cantabria y Navarra: con uno más verificado en cada una saldría su
-  página por comunidad, que hoy no existe.
+- Ampliar el directorio de medios por tandas verificadas. Navarra es la única
+  comunidad que sigue sin página: tiene 2 medios en el directorio y hacen falta
+  3. Con una cabecera navarra más, verificada, su página sale sola. Descartados
+  por no acreditar que sigan publicando: Navarra Capital. Descartado por ámbito:
+  naiz.eus, que es de toda Euskal Herria y no navarro.
 - La política de cookies dice que la web no usa cookies de analítica, y desde
   el 25/12/2026 lleva Google Analytics en las 52 páginas. Hay que decidir entre
   quitar la analítica, cambiar el texto y pedir consentimiento, o medir sin
