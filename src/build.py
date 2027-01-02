@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-# Sin analitica de terceros a proposito: /cookies/ dice que esta web no pone
-# cookies de analitica y que, si algun dia se ponen, se pedira consentimiento
-# previo con un banner. Google Analytics estuvo aqui del 25/12/2026 al
-# 02/01/2027 y se quito por eso. Para volver a ponerlo hace falta antes el
-# banner de consentimiento y reescribir /cookies/ y /privacidad/.
+# Google Analytics 4. /cookies/ declara las dos cookies que instala (_ga y
+# _ga_YS4TGE2FR8), para que y cuanto duran, y /privacidad/ nombra a Google
+# como destinatario. Si se cambia la propiedad, hay que cambiar el nombre de
+# la cookie en legal.py tambien: se llama _ga_ mas el ID sin el 'G-'.
+GA_TAG = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-YS4TGE2FR8"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-YS4TGE2FR8\');</script>'
 
 """Generador estatico de comunicadosdeprensa.es"""
 import os, re, shutil, html, json
@@ -46,6 +46,7 @@ BASE = """<!DOCTYPE html>
 <link rel="preload" href="/fuentes/space-grotesk-latin-500-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/estilo.css?v={css_v}">
 {schema}
+{GA_TAG}
 </head>
 <body>
 <header class="top">
@@ -306,11 +307,13 @@ FORMULARIO = """
 </form>
 """
 
-# El ?v= del CSS se resuelve aqui, antes de cualquier BASE.format(). Si algun
-# dia se anade otro hueco a BASE, o se pasa como argumento en escribir() o se
-# resuelve aqui; un hueco sin rellenar hace fallar main.py entero. Si lo que
-# se inserta lleva llaves (javascript), hay que duplicarlas.
+# El ?v= del CSS y la etiqueta de analitica se resuelven aqui, antes de
+# cualquier BASE.format(). Si se anade otro hueco a BASE, o se pasa como
+# argumento en escribir() o se resuelve aqui: un hueco sin rellenar hace
+# fallar main.py entero.
 BASE = BASE.replace("{css_v}", CSS_V)
+# Las llaves del javascript se duplican para que BASE.format() las respete.
+BASE = BASE.replace("{GA_TAG}", GA_TAG.replace("{", "{{").replace("}", "}}"))
 
 CAJA_LATERAL = """
 <aside class="aside">

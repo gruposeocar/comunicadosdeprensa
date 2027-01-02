@@ -26,10 +26,10 @@ como JSON y que no quedan llaves de formato sin sustituir en el HTML generado.
 
 Si hay que añadir algo a la plantilla de `build.py`, el hueco `{...}` necesita
 su sustitución: o se pasa como argumento en `escribir()`, o se resuelve con un
-`BASE.replace()` como el de `{css_v}`. Un hueco sin rellenar hace que `main.py`
-falle entero, que es lo que pasó con la etiqueta de Analytics entre el 25/12/2026
-y el 02/01/2027. Si el texto que se inserta lleva llaves (por ejemplo
-javascript), hay que duplicarlas para que `BASE.format()` las respete.
+`BASE.replace()` junto a los de `{css_v}` y `{GA_TAG}`. Un hueco sin rellenar
+hace que `main.py` falle entero, que es lo que pasó con la etiqueta de Analytics
+entre el 25/12/2026 y el 02/01/2027. Si el texto que se inserta lleva llaves (por
+ejemplo javascript), hay que duplicarlas para que `BASE.format()` las respete.
 
 ## Despliegue
 
@@ -75,10 +75,11 @@ por sí solo, sin tocar nada más.
   3. Con una cabecera navarra más, verificada, su página sale sola. Descartados
   por no acreditar que sigan publicando: Navarra Capital. Descartado por ámbito:
   naiz.eus, que es de toda Euskal Herria y no navarro.
-- Medición. La web no carga nada de terceros: ni analítica, ni tipografías
-  externas, ni pixeles. Las visitas se miran en Search Console (volcado mensual
-  a su hoja) y, si hace falta detalle de navegación, en las estadísticas de
-  servidor de Hostinger, que salen del log y no usan cookies. Si alguna vez se
-  quiere analítica en la página, antes hay que montar el banner de
-  consentimiento y reescribir `/cookies/` y `/privacidad/`: las dos afirman hoy
-  que no hay seguimiento de terceros.
+- Banner de consentimiento. La web lleva Google Analytics 4 y lo declara en
+  `/cookies/` y en `/privacidad/`, pero no pide consentimiento previo, que es lo
+  que exigen el artículo 22.2 de la LSSI y el RGPD para las cookies de analítica.
+  Declararlas es necesario, pero no basta. Falta un banner que bloquee la
+  etiqueta hasta que la persona acepte, con rechazar tan fácil como aceptar.
+  Mientras no esté, ese es el punto flojo del cumplimiento.
+- Si se cambia la propiedad de Analytics, hay que cambiar también el nombre de
+  la cookie declarado en `legal.py`: es `_ga_` más el ID sin el `G-`.

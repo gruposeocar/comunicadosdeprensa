@@ -124,8 +124,13 @@ def privacidad():
 </table>
 
 <h2>Destinatarios</h2>
-<p>No cedemos datos a terceros salvo obligacion legal. Utilizamos proveedores de alojamiento y de
-correo electronico que actuan como encargados del tratamiento con contrato firmado.</p>
+<p>No vendemos ni cedemos datos a terceros salvo obligacion legal. Utilizamos proveedores de
+alojamiento y de correo electronico que actuan como encargados del tratamiento con contrato firmado.</p>
+<p>La web usa además Google Analytics para medir su audiencia, de modo que Google trata datos de
+navegación (como tu dirección IP y las páginas que visitas) como encargado del tratamiento, y puede
+hacerlo fuera del Espacio Economico Europeo. Esos datos no se cruzan con los que nos facilitas en el
+formulario. El detalle de las cookies que instala, y cómo rechazarlas, está en la
+<a href="/cookies/">política de cookies</a>.</p>
 <p>Cuando contratas un servicio de distribucion, los datos de contacto que figuren en tu nota de prensa
 se envian a los medios seleccionados, ya que esa es la finalidad del servicio.</p>
 
@@ -264,33 +269,56 @@ que se acepta el presupuesto, que te enviamos junto con el.</p>
 
 def cookies():
     c = """
-<h2>Que cookies usamos</h2>
-<p>Este sitio web <strong>no utiliza cookies de analitica, de publicidad ni de seguimiento de
-terceros</strong>. No hay rastreadores, ni pixeles publicitarios, ni perfilado de visitantes.</p>
+<h2>Qué cookies usamos</h2>
+<p>Esta web utiliza <strong>cookies de analitica</strong> de Google Analytics 4, para saber cuánta
+gente nos visita y qué páginas lee. <strong>No usamos cookies de publicidad</strong>: no hay pixeles
+publicitarios, ni remarketing, ni venta de datos, ni perfilado para anunciarte nada.</p>
+
+<h2>Cookies de analitica</h2>
+<p>Son cookies propias, instaladas desde este dominio, cuyo contenido se envía a Google para elaborar
+las estadísticas de uso de la web.</p>
+<table>
+<thead><tr><th>Cookie</th><th>Para qué sirve</th><th>Duración</th><th>Quién la trata</th></tr></thead>
+<tbody>
+<tr><td><code>_ga</code></td><td>Distinguir una visita de otra, para no contar dos veces a la misma
+persona</td><td>2 anos</td><td>Google</td></tr>
+<tr><td><code>_ga_YS4TGE2FR8</code></td><td>Mantener el estado de la sesión de Google Analytics 4
+</td><td>2 anos</td><td>Google</td></tr>
+</tbody>
+</table>
+<p>La analítica está configurada para medir audiencia, no para identificarte: no cruzamos estos datos
+con los que nos das en el formulario, ni los usamos para tomar decisiones sobre ti. Los informes que
+vemos son agregados (páginas más vistas, de qué país llega la gente, qué buscaron).</p>
 
 <h2>Cookies tecnicas</h2>
 <p>El servidor puede generar cookies estrictamente necesarias para el funcionamiento del sitio y para
-la seguridad de la conexion. Estas cookies estan exentas del deber de consentimiento previo segun el
-articulo 22.2 de la LSSI y la guia de la Agencia Espanola de Proteccion de Datos.</p>
+la seguridad de la conexion. Estas cookies están exentas del deber de consentimiento previo segun el
+articulo 22.2 de la LSSI y la guia de la Agencia Espanola de Proteccion de Datos. Las de analítica
+de la tabla de arriba no están exentas.</p>
 
 <h2>Servicios de terceros</h2>
+<p>Google Analytics lo presta Google, que actúa como encargado del tratamiento y puede tratar los
+datos fuera del Espacio Economico Europeo. Puedes consultar cómo trata Google los datos de
+Analytics en su propia politica de privacidad.</p>
 <p>El formulario de contacto se procesa mediante un servicio externo de envio de formularios, que trata
 unicamente los datos que tu introduces para hacernoslos llegar.</p>
-<p>Las tipografias de la web se sirven desde este mismo dominio. Tu navegador no se conecta a
-Google ni a ningun otro servidor de terceros para cargarlas, asi que nadie fuera de esta web recibe tu
-direccion IP por ese motivo.</p>
+<p>Las tipografias de la web se sirven desde este mismo dominio, asi que tu navegador no se conecta a
+ningun servidor de terceros para cargarlas.</p>
 <p>Los enlaces a medios de comunicacion que aparecen en el directorio llevan a webs de terceros que si
 pueden utilizar cookies propias. Te recomendamos consultar sus respectivas politicas.</p>
 
-<h2>Como gestionar las cookies</h2>
+<h2>Cómo rechazar o eliminar las cookies</h2>
 <p>Puedes configurar tu navegador para bloquear o eliminar cookies en cualquier momento desde las
-opciones de privacidad de Chrome, Firefox, Safari o Edge. Bloquear las cookies tecnicas de este sitio
-no impide su navegacion.</p>
+opciones de privacidad de Chrome, Firefox, Safari o Edge. También puedes instalar el complemento de
+inhabilitación de Google Analytics para navegadores, que impide que cualquier web envíe tus datos de
+navegacion a Google Analytics.</p>
+<p>Bloquear o eliminar estas cookies no impide navegar por esta web: todo sigue funcionando igual, y
+lo único que pasa es que tu visita no se cuenta en nuestras estadísticas.</p>
 
 <h2>Actualizaciones</h2>
-<p>Si en el futuro incorporamos herramientas de analitica, actualizaremos esta politica y solicitaremos
-tu consentimiento previo mediante un banner antes de instalar ninguna cookie no exenta.</p>
+<p>Esta politica se actualiza cuando cambian las cookies que instala la web. Ultima revision: 2 de
+enero de 2027, al declarar las cookies de analitica.</p>
 """
     return simple("/cookies/", "Politica de cookies", "Politica de cookies | ComunicadosdePrensa.es",
-                  "Este sitio no utiliza cookies de analitica ni publicitarias. Informacion sobre cookies "
-                  "tecnicas y servicios de terceros.", c)
+                  "Qué cookies instala esta web, para qué sirven y cuánto duran, y cómo rechazarlas o "
+                  "eliminarlas desde tu navegador.", c)
