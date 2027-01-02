@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-GA_TAG = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-YS4TGE2FR8"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-YS4TGE2FR8\');</script>'
+# Sin analitica de terceros a proposito: /cookies/ dice que esta web no pone
+# cookies de analitica y que, si algun dia se ponen, se pedira consentimiento
+# previo con un banner. Google Analytics estuvo aqui del 25/12/2026 al
+# 02/01/2027 y se quito por eso. Para volver a ponerlo hace falta antes el
+# banner de consentimiento y reescribir /cookies/ y /privacidad/.
 
 """Generador estatico de comunicadosdeprensa.es"""
 import os, re, shutil, html, json
@@ -42,7 +46,6 @@ BASE = """<!DOCTYPE html>
 <link rel="preload" href="/fuentes/space-grotesk-latin-500-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/estilo.css?v={css_v}">
 {schema}
-{GA_TAG}
 </head>
 <body>
 <header class="top">
@@ -303,11 +306,11 @@ FORMULARIO = """
 </form>
 """
 
-# El ?v= del CSS y la etiqueta de analitica se resuelven aqui,
-# antes de cualquier BASE.format().
+# El ?v= del CSS se resuelve aqui, antes de cualquier BASE.format(). Si algun
+# dia se anade otro hueco a BASE, o se pasa como argumento en escribir() o se
+# resuelve aqui; un hueco sin rellenar hace fallar main.py entero. Si lo que
+# se inserta lleva llaves (javascript), hay que duplicarlas.
 BASE = BASE.replace("{css_v}", CSS_V)
-# Las llaves del javascript se duplican para que BASE.format() las respete.
-BASE = BASE.replace("{GA_TAG}", GA_TAG.replace("{", "{{").replace("}", "}}"))
 
 CAJA_LATERAL = """
 <aside class="aside">
